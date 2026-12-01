@@ -25,7 +25,7 @@ Attempt cold (≤ 40 min each): `validate_bst`, `build_tree_pre_in`. Both comfor
 - [x] `same_tree` · Easy · `./dsa test 10/same_tree`
 - [ ] `subtree` · Easy · `./dsa test 10/subtree`
 - [ ] `lca_bst` · Medium · `./dsa test 10/lca_bst` · ⭐ interview priority
-- [ ] `level_order` · Medium · `./dsa test 10/level_order` · ⭐ interview priority
+- [x] `level_order` · Medium · `./dsa test 10/level_order` · ⭐ interview priority
 - [ ] `validate_bst` · Medium · `./dsa test 10/validate_bst` · ⭐ interview priority
 - [ ] `kth_smallest_bst` · Medium · `./dsa test 10/kth_smallest_bst`
 - [ ] `build_tree_pre_in` · Medium · `./dsa test 10/build_tree_pre_in`
