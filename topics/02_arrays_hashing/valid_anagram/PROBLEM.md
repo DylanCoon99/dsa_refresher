@@ -18,6 +18,9 @@ exactly once. Given `s` and `t`, return `true` if they are anagrams.
 ## Target
 Time: O(n) · Space: O(1) (26 counters)
 
+## Python
+`def isAnagram(s: str, t: str) -> bool` in `valid_anagram.py` · Run: `./dsa test 02/valid_anagram --py`
+
 ## Hints
 <details><summary>Hint 1</summary>If the lengths differ, you can answer immediately. Otherwise, what do two anagrams have in common letter by letter?</details>
 <details><summary>Hint 2</summary>Would 26 counters, incremented for <code>s</code> and decremented for <code>t</code>, end up all zero exactly for anagrams?</details>

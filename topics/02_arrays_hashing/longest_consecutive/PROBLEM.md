@@ -19,6 +19,10 @@ the list, and duplicates count once. An empty list gives 0.
 ## Target
 Time: O(n) expected · Space: O(n)
 
+## Python
+`def longestConsecutive(nums: list[int]) -> int` in `longest_consecutive.py` · Run: `./dsa test 02/longest_consecutive --py`
+- The `INT_MIN`/`INT_MAX` cases are plain value checks (`-2**31`, `2**31 - 1`); Python integers cannot overflow on `x + 1` or `x - 1`.
+
 ## Hints
 <details><summary>Hint 1</summary>Put every value into a hash set. Which values are the <em>start</em> of a run?</details>
 <details><summary>Hint 2</summary>If <code>x - 1</code> is in the set, can <code>x</code> ever start the longest run? If not, from which values do you need to count upward at all?</details>

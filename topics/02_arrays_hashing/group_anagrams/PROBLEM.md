@@ -20,6 +20,11 @@ word appears in exactly one group; duplicate words stay duplicated.
 ## Target
 Time: O(n · L log L), or O(n · L) with letter counts · Space: O(n · L) · Where: n = number of words, L = length of the longest word.
 
+## Python
+`def groupAnagrams(strs: list[str]) -> list[list[str]]` in `group_anagrams.py` · Run: `./dsa test 02/group_anagrams --py`
+- Dict keys must be hashable: a `list` cannot be a key, but a `str` or `tuple` can.
+- Group order and the order inside a group are ignored by the tests.
+
 ## Hints
 <details><summary>Hint 1</summary>Two words are anagrams exactly when they share some canonical form. What could that form be?</details>
 <details><summary>Hint 2</summary>If every word is mapped to its canonical form (for example its letters sorted), can a hash map from that form to a list of words do the grouping in one pass?</details>

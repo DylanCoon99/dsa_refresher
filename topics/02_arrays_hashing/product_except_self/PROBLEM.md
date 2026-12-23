@@ -19,6 +19,10 @@ product and every suffix product fits in a 32-bit `int`.
 ## Target
 Time: O(n) · Space: O(1) extra, not counting the output list
 
+## Python
+`def productExceptSelf(nums: list[int]) -> list[int]` in `product_except_self.py` · Run: `./dsa test 02/product_except_self --py`
+- Python integers do not overflow, so the tests do not check 32-bit wraparound; the inputs keep every product within 32-bit range anyway.
+
 ## Hints
 <details><summary>Hint 1</summary>Split the product for position i into two parts: everything to the left of i, and everything to the right of i.</details>
 <details><summary>Hint 2</summary>Can you fill the answer with left products in one pass, then sweep right-to-left multiplying in a running right product?</details>

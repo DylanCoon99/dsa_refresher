@@ -38,6 +38,12 @@ Time: O(1) expected per operation (amortized, counting resizes) · Space: O(n)
 - §11.4 (3e) / §11.4 (4e), "Open addressing": intro only, for the comparison with chaining (≈10 min).
 - Skip if: you can explain α and why resizing keeps operations O(1) amortized.
 
+## Python
+`class HashMap` in `hash_map.py` · Run: `./dsa test 02/hash_map --py`
+- Methods: `__init__(self, initial_buckets: int = 8)`, `put(key, value) -> None`, `get(key) -> int | None`, `erase(key) -> bool`, `size() -> int`, `bucketCount() -> int`. `get` returns `None` for an absent key.
+- Do not use `dict` or `set` for storage (honor system, not enforced by the tests). Use a list of buckets, each a list of `[key, value]` pairs; the built-in `hash()` is allowed.
+- Every bucket-count and load-factor check from C++ is kept.
+
 ## Hints
 <details><summary>Hint 1</summary>Index a bucket with <code>std::hash&lt;std::string&gt;{}(key) % bucketCount()</code>. Each operation then only scans one short chain.</details>
 <details><summary>Hint 2</summary>When the bucket count changes, every key's bucket index changes too. What must you do to the existing entries?</details>
