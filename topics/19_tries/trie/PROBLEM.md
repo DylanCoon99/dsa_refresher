@@ -34,6 +34,11 @@ Time: O(L) per operation for a word of length L · Space: O(total inserted chara
 ## Mastery
 Under 10 minutes from memory.
 
+## Python
+`class Trie` with `insert(word)`, `search(word)`, `startsWith(prefix)` in `trie.py` · Run: `./dsa test 19/trie --py`
+- Write your own node class; children may be a `dict` or a 26-slot list, either passes. Python has no destructor or copy constructor to write, so those C++ requirements (and the "create and destroy many tries" test) do not apply. Separate `Trie` objects must not share nodes; the tests reject class-level storage.
+- The Large test uses the same sizes as C++: 3·10⁴ words of length 20, then 3·10⁴ queries each asked as both `search` and `startsWith`. Inserting every word and answering every query must finish in 2 s together. Scanning a list of all inserted words per query takes over 10 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>Each node represents a prefix. What do you need to store in a node to know (a) where the next letter leads and (b) whether the prefix is itself a word?</details>
 <details><summary>Hint 2</summary>Can `search` and `startsWith` share one "walk down the letters" helper that differs only in what it checks at the last node?</details>

@@ -22,6 +22,11 @@ You are given a grid of lowercase letters `board` and a list of lowercase `words
 ## Target
 Time: roughly O(cells · 4 · 3^(L-1)) in the worst case, but only paths that are prefixes of some word are explored · Space: O(total characters in words) for the trie · Where: cells = rows × columns of the board, L = length of the longest word.
 
+## Python
+`def findWords(board: list[list[str]], words: list[str]) -> list[str]` in `word_search_ii.py` · Run: `./dsa test 19/word_search_ii --py`
+- `board` is a list of rows of one-character strings. The tests pass your function its own copy, so you may mark visited cells in place.
+- The Large test uses a 12×12 board (85% `a`, 10% `b`, 5% `c`) and 3·10⁴ words that all have length 10 (C++ uses lengths 1 to 10), and the call must finish in 2 s. Running a separate board DFS for every word takes over 10 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>Searching the board once per word repeats the same path exploration thousands of times. How could one board DFS test every word at the same time?</details>
 <details><summary>Hint 2</summary>Put all the words in a trie and walk the trie and the board together, stopping as soon as the current path is not a prefix of any word. Once a word is found, delete its trie node (and any ancestors left with no children and no word) so that the same dead branch is never explored again.</details>

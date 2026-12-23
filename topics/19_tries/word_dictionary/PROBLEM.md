@@ -24,6 +24,11 @@ After adding `"bad"`, `"dad"`, `"mad"`:
 ## Target
 Time: `addWord` O(L). `search` is O(L) when the pattern has no dots; with dots it may visit many nodes (worst case about the number of trie nodes of depth at most L). Space: O(total characters)
 
+## Python
+`class WordDictionary` with `addWord(word)`, `search(pattern)` in `word_dictionary.py` · Run: `./dsa test 19/word_dictionary --py`
+- Separate `WordDictionary` objects must not share storage; the tests reject class-level storage.
+- The Large test uses 2·10⁴ words and 2·10⁴ patterns (C++ uses 10⁴ of each), which stays inside the 5·10⁴ calls limit, and all searches must finish in 2 s. Scanning every stored word for every pattern takes over 10 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>A plain trie handles the literal letters. What should the search do at a node when the next pattern character is `.`?</details>
 <details><summary>Hint 2</summary>If a `.` means "any child", can you write the search as a recursion over (node, position in the pattern) that returns true as soon as one branch succeeds?</details>
