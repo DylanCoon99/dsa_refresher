@@ -149,12 +149,15 @@ run_timed() {
 
 # make 3.81 compares mtimes at 1-second granularity, so a header edit (or reset) within
 # the same second as a build can leave a stale binary. Track the header checksum each
-# target was last built from and delete its objects when it differs.
+# target was last built from and delete its objects when it differs. The executable is
+# deleted too: a rebuilt object can land in the same second as the old executable, and
+# make would then consider build/bin/<target> up to date and run the stale binary.
 invalidate_if_header_changed() { # <target> <header checksum>
   local f="$BUILD/built/$1"
   mkdir -p "$BUILD/built"
   if [ "$(cat "$f" 2>/dev/null)" != "$2" ]; then
     find "$BUILD/CMakeFiles/$1.dir" -name '*.o' -delete 2>/dev/null
+    rm -f "$BUILD/bin/$1"
   fi
   echo "$2" > "$f"
 }
