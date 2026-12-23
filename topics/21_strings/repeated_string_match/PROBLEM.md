@@ -16,6 +16,10 @@ Given non-empty strings `a` and `b`, return the smallest number `k ≥ 1` such t
 ## Target
 Time: O(|a| + |b|) with KMP, or O(|b| · (|a| + |b|)) is accepted by the tests · Space: O(|a| + |b|)
 
+## Python
+`def repeatedStringMatch(a: str, b: str) -> int` in `repeated_string_match.py` · Run: `./dsa test 21/repeated_string_match --py`
+- The built-in `in` (or `str.find`) is accepted here; the exercise has no Large test and its target allows it.
+
 ## Hints
 <details><summary>Hint 1</summary>How many copies of `a` are needed just to be at least as long as `b`? If `b` appears at all, where can it start (inside the first copy), and how many extra copies can that push you to?</details>
 <details><summary>Hint 2</summary>Only two candidates matter: the smallest k with `k * |a| >= |b|`, and that k plus one. Why is trying anything larger pointless, and what do you return if both fail?</details>

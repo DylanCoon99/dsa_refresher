@@ -30,6 +30,12 @@ Time: O(n) preprocessing, O(1) per query · Space: O(n)
 - §32.2 (3e) / §32.2 (4e), "The Rabin-Karp algorithm": read the rolling update formula for the hash of the next window. Your class generalises it to arbitrary windows via prefix hashes.
 - Skip if: you can explain how to drop the leading character of a window and append a new one in O(1).
 
+## Python
+`class RollingHash` with `hash(pos, len) -> int` in `rolling_hash.py` · Run: `./dsa test 21/rolling_hash --py`
+- The tests check only the properties listed above, never particular values, so any base and modulus work. Verified with moduli 10⁹+7, 2³¹-1, 2⁶¹-1 and 2⁶⁴.
+- Reduce modulo a fixed constant. Python ints do not wrap, so without a modulus the prefix hashes grow with the length of `s` and the Large test takes far longer than 2 s.
+- The Large test uses n = 5·10⁴ (a 500-character block repeated 100 times) and 2·10⁵ calls to `hash` over windows of 1000 to 20000 characters (C++ uses n = 10⁶ and 10⁶ calls). Construction and all calls must finish in 2 s together. Hashing each queried window character by character takes over 20 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>Define prefix hashes H[i] = H[i-1] * B + s[i-1]. Then H[pos + len] contains the substring's hash shifted left by `len` digits plus everything before it. What must you subtract?</details>
 <details><summary>Hint 2</summary>The thing to subtract is H[pos] * B^len, so you need a table of powers of B up to n. With unsigned 64-bit arithmetic that wraps, is the subtraction still correct? (Pick an odd base, and a large random-looking one.)</details>
