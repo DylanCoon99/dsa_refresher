@@ -23,6 +23,11 @@ by zero, and every intermediate result fits in a 32-bit `int`.
 ## Target
 Time: O(n) · Space: O(n)
 
+## Python
+`def evalRPN(tokens: list[str]) -> int` in `eval_rpn.py` · Run: `./dsa test 06/eval_rpn --py`
+- Division truncates toward zero, but Python's `//` floors: `7 // -2` is `-4`, not `-3`. `test_negative_division_truncates` (and the `6 / -132` case) rejects floor division, so handle the sign yourself.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>When you reach an operator, which two values does it need? Where were they last seen?</details>
 <details><summary>Hint 2</summary>Which operand comes off the stack first, and does that matter for `-` and `/`?</details>

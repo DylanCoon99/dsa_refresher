@@ -19,6 +19,10 @@ histogram, i.e. a run of consecutive bars `l..r` with area `(r - l + 1) * min(he
 ## Target
 Time: O(n) · Space: O(n)
 
+## Python
+`def largestRectangleArea(heights: list[int]) -> int` in `largest_rectangle_histogram.py` · Run: `./dsa test 06/largest_rectangle_histogram --py`
+- The Large test uses 10^5 bars of height 1, as in C++; expanding from every bar is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Fix the bar that is the shortest in the rectangle. How far can the rectangle extend to the left and to the right?</details>
 <details><summary>Hint 2</summary>Those extents end at the nearest strictly shorter bar on each side. Can a stack of increasing heights find both while you scan once? What happens to the stack when a shorter bar arrives?</details>

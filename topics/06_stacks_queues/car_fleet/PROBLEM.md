@@ -26,6 +26,10 @@ Return the number of fleets that arrive at `target`. The input cars are in no pa
 ## Target
 Time: O(n log n) · Space: O(n)
 
+## Python
+`def carFleet(target: int, position: list[int], speed: list[int]) -> int` in `car_fleet.py` · Run: `./dsa test 06/car_fleet --py`
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>If no car ever slowed down, when would each car reach the target? Which car must you look at first, and what does a car behind it do if it arrives sooner than that?</details>
 <details><summary>Hint 2</summary>Processing cars from the one closest to the target backwards, what single value do you need to remember about the current front fleet? Can you compare arrival times exactly, without floating-point error?</details>

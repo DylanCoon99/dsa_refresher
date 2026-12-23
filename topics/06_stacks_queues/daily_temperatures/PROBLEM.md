@@ -20,6 +20,10 @@ is `0`. A day with an equal temperature does not count as warmer.
 ## Target
 Time: O(n) · Space: O(n)
 
+## Python
+`def dailyTemperatures(temperatures: list[int]) -> list[int]` in `daily_temperatures.py` · Run: `./dsa test 06/daily_temperatures --py`
+- The Large test uses 10^5 days, as in C++; a forward scan for each day is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Think of the days still waiting for a warmer day. How do their temperatures compare to each other, from the oldest waiting day to the newest?</details>
 <details><summary>Hint 2</summary>When a new day arrives, which waiting days does it resolve, and are they together at one end of that list? Why is each day added and removed at most once?</details>

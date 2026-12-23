@@ -31,6 +31,12 @@ Time: O(1) amortized per operation · Space: O(n)
 - §17.1 (3e) / §16.1 (4e), "Aggregate analysis": read the stack-operations example for the amortized argument (≈10 min).
 - Skip if: you can explain why each element is moved at most twice.
 
+## Python
+`class TwoStackQueue` with `push`, `pop`, `peek`, `empty`, `size` in `queue_two_stacks.py` · Run: `./dsa test 06/queue_two_stacks --py`
+- `pop()` and `peek()` on an empty queue must raise `IndexError`; the tests check this.
+- Use only two Python lists as stacks (`append`, `pop()`, `[-1]`), and no `collections.deque`. The tests cannot check this; it is up to you.
+- The Large test performs 10^6 operations, as in C++; moving every element between the stacks on each operation is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>One stack receives pushes. When you need the front element, the oldest item sits at the bottom of that stack. What would reversing the stack do to the order?</details>
 <details><summary>Hint 2</summary>Do you need to move elements on every pop, or only when the stack you pop from has run dry? Count how many times a single element can ever be moved.</details>
