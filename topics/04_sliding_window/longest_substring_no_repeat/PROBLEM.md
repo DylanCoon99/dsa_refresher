@@ -18,6 +18,11 @@ character appears more than once. The empty string gives 0.
 ## Target
 Time: O(n) · Space: O(alphabet)
 
+## Python
+`def lengthOfLongestSubstring(s: str) -> int` in `longest_substring_no_repeat.py` · Run: `./dsa test 04/longest_substring_no_repeat --py`
+- Printable ASCII (codes 32 to 126) as in C++, including spaces and symbols: the tests include `"a b a!~ "` (answer 5).
+- The Large test uses 5·10^4 characters with a planted all-distinct run of 95; checking every substring is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>When the character at the right end was already seen inside the window, where must the window's left end move to?</details>
 <details><summary>Hint 2</summary>If you store each character's last position, can the left end jump straight there? Is it ever correct to move the left end backward?</details>

@@ -20,6 +20,11 @@ any one is accepted.
 ## Target
 Time: O(|s| + |t|) · Space: O(alphabet)
 
+## Python
+`def minWindow(s: str, t: str) -> str` in `min_window_substring.py` · Run: `./dsa test 04/min_window_substring --py`
+- Where several shortest windows tie, the randomized tests accept any shortest covering window; the fixed examples have a single answer.
+- The Large test uses |s| = 10^5 and |t| = 50, as in C++; testing every substring is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Keep how many characters of `t` are still missing from the window. Expand the right end until that number is 0.</details>
 <details><summary>Hint 2</summary>Once the window covers `t`, how long can you keep shrinking from the left while it still covers `t`? Where should you record the best window?</details>

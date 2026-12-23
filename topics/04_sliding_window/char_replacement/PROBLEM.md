@@ -20,6 +20,10 @@ that can be made to consist of one repeated letter using at most `k` changes.
 ## Target
 Time: O(n) · Space: O(1) (26 counters)
 
+## Python
+`def characterReplacement(s: str, k: int) -> int` in `char_replacement.py` · Run: `./dsa test 04/char_replacement --py`
+- The Large test uses 10^5 letters, as in C++ (answer 45000); recounting every substring is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>For a fixed window, how many changes are needed to make it uniform? Which letter should you keep?</details>
 <details><summary>Hint 2</summary>The window is valid when (length − count of its most frequent letter) ≤ k. Do you really need the exact maximum after the left end moves, or is an over-estimate that never decreases still safe because you only care about finding a longer window?</details>

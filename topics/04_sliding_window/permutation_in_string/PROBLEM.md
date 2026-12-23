@@ -19,6 +19,11 @@ Otherwise return `false`.
 ## Target
 Time: O(|s1| + |s2|) · Space: O(1) (26 counters)
 
+## Python
+`def checkInclusion(s1: str, s2: str) -> bool` in `permutation_in_string.py` · Run: `./dsa test 04/permutation_in_string --py`
+- Returns a `bool`; the tests compare with `is True` / `is False`, so return a real `bool`.
+- The Large tests use |s1| = 5000 and |s2| = 10^5, as in C++; sorting every window is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>A permutation of `s1` has a fixed length. What does that say about the size of the window you need to examine?</details>
 <details><summary>Hint 2</summary>When such a window slides one step, only two letters change. Can you update a count comparison in O(1) instead of recomparing all 26 counts?</details>

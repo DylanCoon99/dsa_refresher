@@ -19,6 +19,10 @@ the maximum of the window at each position, in order. The result has `n − k + 
 ## Target
 Time: O(n) · Space: O(k)
 
+## Python
+`def maxSlidingWindow(nums: list[int], k: int) -> list[int]` in `sliding_window_max.py` · Run: `./dsa test 04/sliding_window_max --py`
+- The Large test uses n = 10^5 and k = 50000, as in C++; scanning every window is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>When a new element arrives, can any earlier element that is smaller than it ever be the maximum of a window again?</details>
 <details><summary>Hint 2</summary>Keep a double-ended queue of indices whose values are in decreasing order. What sits at the front, and when must it be removed because it left the window?</details>
