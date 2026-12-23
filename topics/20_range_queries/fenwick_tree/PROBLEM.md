@@ -26,6 +26,11 @@ Time: O(log n) per call · Space: O(n)
 ## Mastery
 From memory.
 
+## Python
+`class FenwickTree` with `add(i, delta)`, `prefixSum(i)`, `rangeSum(l, r)` in `fenwick_tree.py` · Run: `./dsa test 20/fenwick_tree --py`
+- Build the tree on your own list; the "from memory" goal means no library structure.
+- The Large test uses n = 10⁶ and 4·10⁵ calls (C++ makes 10⁶ calls), and all of them must finish in 2 s together. Summing a plain list slice per `prefixSum` takes over 20 s and fails. Python ints do not overflow, so the C++ "64 bits" case only checks that the total of 5·10⁹ comes out right.
+
 ## Hints
 <details><summary>Hint 1</summary>Cell `j` (1-indexed) stores the sum of the `j & -j` positions ending at `j`. How does a prefix query decompose into such blocks?</details>
 <details><summary>Hint 2</summary>Querying walks `j -= j & -j`; updating walks `j += j & -j`. Why do those two walks visit exactly the blocks that contain, respectively, the prefix and the changed position?</details>

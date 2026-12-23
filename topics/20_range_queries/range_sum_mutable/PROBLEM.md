@@ -22,6 +22,10 @@ Calls to the two methods are interleaved arbitrarily. A prefix-sum array answers
 ## Target
 Time: O(n) build, O(log n) per call · Space: O(n)
 
+## Python
+`class NumArray` with `update(index, val)`, `sumRange(left, right)` in `range_sum_mutable.py` · Run: `./dsa test 20/range_sum_mutable --py`
+- Same Large size as C++ (n = 10⁵, 10⁵ calls), and it must finish in 2 s. Summing a list slice per query takes over 10 s and fails. A Fenwick tree, a segment tree, or sqrt decomposition (blocks of about 300) all fit.
+
 ## Hints
 <details><summary>Hint 1</summary>You need prefix-like sums that survive point changes. Which structure from this topic updates one position and answers prefix queries, both in O(log n)?</details>
 <details><summary>Hint 2</summary>An `update` is an assignment. If the structure only supports "add delta", what delta do you pass?</details>

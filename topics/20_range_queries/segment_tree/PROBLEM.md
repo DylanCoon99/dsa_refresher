@@ -31,6 +31,11 @@ Time: O(n) build, O(log n) per call · Space: O(n)
 ## Mastery
 With brief reference.
 
+## Python
+`class SegmentTree` with `update(i, value)`, `query(l, r)` in `segment_tree.py` · Run: `./dsa test 20/segment_tree --py`
+- Build the tree on your own list; no library structure. A recursive tree is fine: its depth is about 17 for n = 10⁵.
+- Same Large size as C++ (n = 10⁵, 10⁵ calls), and it must finish in 2 s. Summing a list slice per query takes over 10 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>Each node covers a range of positions and stores that range's sum. How does a node's value follow from its two children?</details>
 <details><summary>Hint 2</summary>A query range overlaps a node's range in one of three ways: not at all, fully, or partially. What do you return in each case, and why does that visit only O(log n) nodes?</details>

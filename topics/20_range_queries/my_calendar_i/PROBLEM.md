@@ -25,6 +25,12 @@ Time: O(log n) per `book` (a scan of all bookings is O(n) per call, O(n²) in to
 - §14.3 (3e) / §17.3 (4e), "Interval trees": read INTERVAL-SEARCH. Finding any stored interval that overlaps a query interval is exactly this operation. A `std::map` keyed by start with `lower_bound` is the practical equivalent.
 - Skip if: you can explain why only the stored booking just before and the one just after `start` need to be checked.
 
+## Python
+`class MyCalendar` with `book(start, end) -> bool` in `my_calendar_i.py` · Run: `./dsa test 20/my_calendar_i --py`
+- `book` must return a real `bool` (the tests compare with `is True` / `is False`).
+- Python has no ordered map in the standard library. A sorted list kept with `bisect` (`bisect_left` plus `insert`, or `insort`) is a correct design: the insert is O(n) but a fast memmove, and it passes.
+- The Large test makes 4·10⁴ bookings plus 1000 rejected ones (C++ uses 10⁵), and all calls must finish in 2 s. Comparing against every stored booking takes over 10 s and fails.
+
 ## Hints
 <details><summary>Hint 1</summary>Keep the bookings sorted by start. If the existing bookings never overlap each other, which one or two neighbours of the new interval could possibly collide with it?</details>
 <details><summary>Hint 2</summary>With an ordered map from start to end, what does `lower_bound(start)` give you, and what two comparisons decide the answer?</details>
