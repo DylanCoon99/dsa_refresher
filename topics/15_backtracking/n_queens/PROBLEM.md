@@ -19,6 +19,10 @@ returned in any order. If there is no placement, return an empty list.
 ## Target
 Time: roughly O(n!) with pruning · Space: O(n) recursion depth beyond the output
 
+## Python
+`def solveNQueens(n: int) -> list[list[str]]` in `n_queens.py` · Run: `./dsa test 15/n_queens --py`
+- Each placement is a list of `n` strings of `'Q'` and `'.'`. There is no Large test; the tests check solution counts and validity for n = 1..9.
+
 ## Hints
 <details><summary>Hint 1</summary>Every row must hold exactly one queen. If you place queens row by row, what does that leave to track?</details>
 <details><summary>Hint 2</summary>Which two quantities, computed from (row, col), are constant along a "/" diagonal and along a "\" diagonal? Can you keep a set (or boolean array) for each?</details>

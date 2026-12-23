@@ -34,6 +34,10 @@ std::vector<std::vector<int>> allCombinations(int n, int k);
 ## Target
 Time: O(n · 2ⁿ) for subsets, O(n · n!) for permutations, O(k · C(n, k)) for combinations (output-sensitive) · Space: O(n) recursion depth beyond the output
 
+## Python
+`def allSubsets(items: list[int]) -> list[list[int]]`, `def allPermutations(items: list[int]) -> list[list[int]]` and `def allCombinations(n: int, k: int) -> list[list[int]]` in `backtracking_templates.py` · Run: `./dsa test 15/backtracking_templates --py`
+- Results are lists of lists of ints. There is no Large test; the tests check counts up to n = 8 and that no result repeats.
+
 ## Hints
 <details><summary>Hint 1</summary>
 

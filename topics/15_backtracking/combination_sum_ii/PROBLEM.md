@@ -22,6 +22,10 @@ any order, with any order inside each. If there is none, return an empty list.
 ## Target
 Time: exponential in the worst case, but proportional to the work for *distinct* combinations: with the duplicate skip, 100 equal values and target 30 must finish instantly · Space: O(n) recursion depth beyond the output
 
+## Python
+`def combinationSum2(candidates: list[int], target: int) -> list[list[int]]` in `combination_sum_ii.py` · Run: `./dsa test 15/combination_sum_ii --py`
+- Results are lists of lists of ints. The Large test uses 100 equal values with target 30, as in C++, and the call must finish in 2 s. Enumerating every set of positions and removing repeats afterwards (about 3·10²⁵ sets) times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Sort the candidates first. What does that let you say about equal values?</details>
 <details><summary>Hint 2</summary>At one recursion level, once you have tried a value as the next pick, why is trying an equal value again at the same level pointless?</details>

@@ -19,6 +19,10 @@ a subset does not matter. No subset may appear twice.
 ## Target
 Time: O(n · 2ⁿ) · Space: O(n) recursion depth beyond the output
 
+## Python
+`def subsets(nums: list[int]) -> list[list[int]]` in `subsets.py` · Run: `./dsa test 15/subsets --py`
+- Results are lists of lists of ints. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Each element is either in the subset or not. Can you decide that one element at a time, going left to right?</details>
 <details><summary>Hint 2</summary>If you record the current path at every node of the recursion (not only at the leaves), which start index do you pass down so no subset is generated twice?</details>

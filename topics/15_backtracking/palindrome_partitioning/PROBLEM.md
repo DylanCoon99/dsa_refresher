@@ -19,6 +19,10 @@ gives back `s`), so the order inside a split matters. The splits themselves may 
 ## Target
 Time: O(n · 2ⁿ) · Space: O(n) recursion depth beyond the output
 
+## Python
+`def partition(s: str) -> list[list[str]]` in `palindrome_partitioning.py` · Run: `./dsa test 15/palindrome_partitioning --py`
+- Each split is a list of `str` pieces. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Choose the first piece: it is a prefix of the remaining string. Which prefixes are allowed?</details>
 <details><summary>Hint 2</summary>After choosing a palindromic prefix, what remains is the same problem on a shorter suffix. When is a split complete?</details>

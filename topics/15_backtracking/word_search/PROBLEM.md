@@ -22,6 +22,11 @@ Board `{{A,B,C,E},{S,F,C,S},{A,D,E,E}}`:
 ## Target
 Time: O(rows · cols · 3^L) in the worst case, where L = word.size() · Space: O(L) recursion depth
 
+## Python
+`def exist(board: list[list[str]], word: str) -> bool` in `word_search.py` · Run: `./dsa test 15/word_search --py`
+- `board` is a list of rows, each a list of single-character strings. The tests build a fresh board for every call, so modifying it in place (and restoring it) is fine.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Try every cell as the start. From a cell that matches the next letter, what are the up-to-four neighbours you may continue to?</details>
 <details><summary>Hint 2</summary>How can you mark a cell as "in use" while exploring it, and what must you do to it when you back out? (The board is passed by value, so you may modify your copy.)</details>

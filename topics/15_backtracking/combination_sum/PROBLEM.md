@@ -22,6 +22,10 @@ return an empty list.
 ## Target
 Time: exponential in target / min(candidates) (output-sensitive; pruning keeps it to the actual combinations explored) · Space: O(target / min(candidates)) recursion depth beyond the output
 
+## Python
+`def combinationSum(candidates: list[int], target: int) -> list[list[int]]` in `combination_sum.py` · Run: `./dsa test 15/combination_sum --py`
+- Results are lists of lists of ints. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>To avoid {2,3} and {3,2} both appearing, can you only ever pick candidates in non-decreasing index order?</details>
 <details><summary>Hint 2</summary>When you pick candidate i, which index do you recurse from: i or i + 1? What does that say about reuse?</details>

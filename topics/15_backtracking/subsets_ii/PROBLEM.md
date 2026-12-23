@@ -20,6 +20,10 @@ elements inside a subset does not matter. No subset may appear twice.
 ## Target
 Time: O(n · 2ⁿ) · Space: O(n) recursion depth beyond the output
 
+## Python
+`def subsetsWithDup(nums: list[int]) -> list[list[int]]` in `subsets_ii.py` · Run: `./dsa test 15/subsets_ii --py`
+- Results are lists of lists of ints. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>If equal values sit next to each other, which copy of a value can you pick first? Is it ever useful to pick the second copy without the first?</details>
 <details><summary>Hint 2</summary>After sorting, at a given recursion level, when should you skip a candidate because it equals the one you just tried at that same level?</details>
