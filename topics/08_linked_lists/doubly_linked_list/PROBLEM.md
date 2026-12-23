@@ -33,6 +33,13 @@ Time: O(1) per operation except `remove` and `toVector`, which are O(n) · Space
 - §10.2 (3e) / §10.2 (4e), "Linked lists": read LIST-INSERT and LIST-DELETE, then the sentinel versions.
 - Skip if: you can write delete without any head/tail special case.
 
+## Python
+`class DoublyLinkedList` with `pushFront`, `pushBack`, `popFront`, `popBack`, `front`, `back`, `remove`, `size`, `empty`, `toList` in `doubly_linked_list.py` · Run: `./dsa test 08/doubly_linked_list --py`
+- `toList()` replaces C++ `toVector()` and returns a `list[int]`.
+- `popFront`, `popBack`, `front` and `back` raise `IndexError` on an empty list (the tests check this, including after the list has been emptied).
+- The stub defines its own `Node` class for you to use or change. Do not store the elements in a `list` or `collections.deque`; this is an honor-system rule the tests cannot detect, and so is the sentinel-node requirement.
+- The destructor and double-free test are C++-only and are dropped.
+
 ## Hints
 <details><summary>Hint 1</summary>If the list always has a dummy node at each end, can every real node be assumed to have a non-null prev and next?</details>
 <details><summary>Hint 2</summary>Which single helper (unlink a node, insert before a node) can all of pushFront, pushBack, popFront, popBack and remove be written with?</details>

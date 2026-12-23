@@ -20,6 +20,10 @@ the last node's `next` is `nullptr`. The head node stays the head. The function 
 ## Target
 Time: O(n) · Space: O(1) extra (not measurable by the tests)
 
+## Python
+`def reorderList(head: ListNode | None) -> None` in `reorder_list.py` · Run: `./dsa test 08/reorder_list --py`
+- `ListNode` comes from `dsa_helpers`; the stub already imports it. Return nothing; the tests check that the same node objects (`is`) appear in the new order.
+
 ## Hints
 <details><summary>Hint 1</summary>The output alternates between the front half and the back half read backwards. How do you find the middle node, and how do you read the second half backwards?</details>
 <details><summary>Hint 2</summary>Split at the middle, reverse the second half, then weave the two halves together. What must the final node's next become?</details>

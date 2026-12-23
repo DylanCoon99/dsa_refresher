@@ -20,6 +20,10 @@ You may `delete` nodes you remove; the tests never free nodes, so it makes no di
 ## Target
 Time: O(n + m) · Space: O(1) extra if you relink nodes (not checked by the tests) · Where: n and m = the lengths of the two lists.
 
+## Python
+`def mergeTwoLists(list1: ListNode | None, list2: ListNode | None) -> ListNode | None` in `merge_two_lists.py` · Run: `./dsa test 08/merge_two_lists --py`
+- `ListNode` comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+
 ## Hints
 <details><summary>Hint 1</summary>Which of the two current heads must come next in the output? Could a dummy head node save you a special case for the first output node?</details>
 <details><summary>Hint 2</summary>When one list runs out, what is left of the other?</details>

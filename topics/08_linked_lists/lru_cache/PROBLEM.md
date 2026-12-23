@@ -28,6 +28,11 @@ Time: O(1) per operation · Space: O(capacity)
 - §10.2 (3e) / §10.2 (4e), "Linked lists": re-read the sentinel version of LIST-DELETE; moving a node to the front is one delete plus one insert.
 - Skip if: you can splice a node out of a doubly linked list and re-insert it at the front without any head/tail special case.
 
+## Python
+`class LRUCache` with `get(key)` and `put(key, value)` in `lru_cache.py` · Run: `./dsa test 08/lru_cache --py`
+- Do not use `collections.OrderedDict`; a dict plus your own doubly linked list is the intended design. The tests cannot detect this, it is an honor-system rule.
+- The Large test runs 2·10^5 operations at capacity 10^4, as in C++; scanning the entries on every operation is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>You need two things in O(1): find an entry by key, and know which entry is oldest. Which structure gives each?</details>
 <details><summary>Hint 2</summary>If the hash map stores a pointer to the entry's node in a doubly linked list ordered by recency, what does a "touch" cost?</details>

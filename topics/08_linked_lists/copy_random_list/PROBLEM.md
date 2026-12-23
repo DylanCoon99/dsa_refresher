@@ -22,6 +22,11 @@ Written as `{val, index of random target or -1}` per node:
 ## Target
 Time: O(n) · Space: O(n) with a hash map, or O(1) extra by interleaving copies with the originals (then you must restore the original)
 
+## Python
+`def copyRandomList(head: RandomListNode | None) -> RandomListNode | None` in `copy_random_list.py` · Run: `./dsa test 08/copy_random_list --py`
+- `RandomListNode` (fields `val`, `next`, `random`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The Large test uses 10^5 nodes, as in C++; looking up each random target by walking from the head is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>The hard part is "which new node does this random pointer correspond to?". What structure maps old node to new node in O(1)?</details>
 <details><summary>Hint 2</summary>Can you create all the copies first, and fill in next and random only once every copy exists?</details>

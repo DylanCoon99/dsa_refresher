@@ -20,6 +20,10 @@ Removing the head changes which node is returned. You may `delete` nodes you rem
 ## Target
 Time: O(n), ideally one pass · Space: O(1). The tests cannot tell one pass from two.
 
+## Python
+`def removeNthFromEnd(head: ListNode | None, n: int) -> ListNode | None` in `remove_nth_from_end.py` · Run: `./dsa test 08/remove_nth_from_end --py`
+- `ListNode` comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+
 ## Hints
 <details><summary>Hint 1</summary>If you knew the list length L, which node (counting from the front) would you need to stop at? Is a dummy head useful when the removed node is the first one?</details>
 <details><summary>Hint 2</summary>Can two pointers kept n nodes apart find that position in a single pass?</details>

@@ -21,6 +21,11 @@ nodes in a Debug+ASan build that overflows the stack and the test reports CRASH.
 ## Target
 Time: O(n) · Space: O(1) (the tests cannot measure extra space; they only reject deep recursion at 10⁶ nodes)
 
+## Python
+`def reverseList(head: ListNode | None) -> ListNode | None` in `reverse_linked_list.py` · Run: `./dsa test 08/reverse_linked_list --py`
+- `ListNode` comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The Large test uses 10^6 nodes, as in C++. A recursive reversal raises `RecursionError` there (Python's default recursion limit is about 1000, and the tests do not raise it); that is the intended lesson, so write it iteratively.
+
 ## Hints
 <details><summary>Hint 1</summary>While walking the list, what must you remember before you overwrite a node's next pointer?</details>
 <details><summary>Hint 2</summary>Can you keep two pointers, "the reversed part so far" and "the rest", and move one node from the second to the first each step?</details>
