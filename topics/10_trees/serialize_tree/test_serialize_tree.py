@@ -72,11 +72,11 @@ def test_repeated_values():
     check_round_trip(build_tree([7, 7, 7, 7, None, 7, 7]))
 
 
-def test_chains_of_700_nodes():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    check_round_trip(build_chain(700))
+def test_chains_of_450_nodes():
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    check_round_trip(build_chain(450))
     left = None
-    for i in range(700):
+    for i in range(450):
         left = TreeNode(i, left, None)
     check_round_trip(left)
 

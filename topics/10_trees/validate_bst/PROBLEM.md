@@ -30,7 +30,7 @@ Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 `def isValidBST(root: TreeNode | None) -> bool` in `validate_bst.py` · Run: `./dsa test 10/validate_bst --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
 - Python ints do not overflow, but the tests still include the values -2^31 and 2^31 - 1 (and duplicates of them), so a bound such as `-2**31` used as "no lower bound" gives a wrong answer there. Return a real `bool`; the fixed-case tests compare with `is True` / `is False`.
-- The skewed-tree tests have 700 nodes (C++ uses 1000), so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The skewed-tree tests have 450 nodes (C++ uses 1000; the 1000-node bound above is 450 for the Python chain tests), so a recursive solution stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>When you go into a child, what range of values is allowed for the whole subtree there? How does that range shrink as you descend?</details>

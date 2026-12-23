@@ -24,7 +24,7 @@ Time: O(min(n, m)) · Space: O(h) · Where: n and m = the node counts of the two
 ## Python
 `def isSameTree(p: TreeNode | None, q: TreeNode | None) -> bool` in `same_tree.py` · Run: `./dsa test 10/same_tree --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The two chain tests use 700 and 699 nodes (C++ uses 1000 and 999) so recursion stays under Python's limit (about 1000 frames). Return a real `bool`; the tests compare with `is True` / `is False`.
+- The two chain tests use 450 and 449 nodes (C++ uses 1000 and 999) so recursion stays under Python's limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain. Return a real `bool`; the tests compare with `is True` / `is False`.
 
 ## Hints
 <details><summary>Hint 1</summary>When are two single positions "equal"? Consider the cases: both empty, exactly one empty, both present.</details>

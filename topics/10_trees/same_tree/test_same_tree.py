@@ -36,7 +36,7 @@ def test_equal_larger_trees_negative_and_extreme_values():
     assert isSameTree(build_tree(spec), build_tree(spec)) is True
 
 
-def test_two_separate_700_node_chains():
-    # 700 (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    assert isSameTree(build_chain(700), build_chain(700)) is True
-    assert isSameTree(build_chain(700), build_chain(699)) is False
+def test_two_separate_450_node_chains():
+    # 450 (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    assert isSameTree(build_chain(450), build_chain(450)) is True
+    assert isSameTree(build_chain(450), build_chain(449)) is False

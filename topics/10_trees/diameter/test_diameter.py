@@ -23,8 +23,8 @@ def test_longest_path_does_not_pass_through_the_root():
 
 
 def test_chain():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    assert diameterOfBinaryTree(build_chain(700)) == 699
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    assert diameterOfBinaryTree(build_chain(450)) == 449
 
 
 def test_path_bends_at_the_root():

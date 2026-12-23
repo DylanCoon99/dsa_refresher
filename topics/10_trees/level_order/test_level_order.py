@@ -52,12 +52,12 @@ def test_unbalanced_gaps_inside_a_level():
     assert levelOrder(t) == [[1], [2, 3], [4, 5], [6, 7]]
 
 
-def test_right_chain_of_700_nodes_has_700_rows():
-    # 700 (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    r = levelOrder(build_chain(700))
-    assert len(r) == 700, f"expected 700 rows, got {len(r)}"
+def test_right_chain_of_450_nodes_has_450_rows():
+    # 450 (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    r = levelOrder(build_chain(450))
+    assert len(r) == 450, f"expected 450 rows, got {len(r)}"
     assert r[0] == [0]
-    assert r[699] == [699]
+    assert r[449] == [449]
 
 
 def test_randomized_vs_depth_bucketing():

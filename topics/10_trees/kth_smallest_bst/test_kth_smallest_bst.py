@@ -37,12 +37,12 @@ def test_negative_and_extreme_values():
     assert kthSmallest(t, 3) == INT_MAX
 
 
-def test_right_chain_of_700_nodes():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    t = build_chain(700)
+def test_right_chain_of_450_nodes():
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    t = build_chain(450)
     assert kthSmallest(t, 1) == 0
-    assert kthSmallest(t, 700) == 699
-    assert kthSmallest(t, 350) == 349
+    assert kthSmallest(t, 450) == 449
+    assert kthSmallest(t, 225) == 224
 
 
 def test_randomized_balanced_bsts():

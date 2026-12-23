@@ -27,7 +27,7 @@ Time: O(n · m) simple approach (n and m the node counts) · Space: O(h) · Wher
 ## Python
 `def isSubtree(root: TreeNode | None, subRoot: TreeNode | None) -> bool` in `subtree.py` · Run: `./dsa test 10/subtree --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The deep-match test uses a 700-node chain and matches the last three nodes 697, 698, 699 (C++ uses 1000 nodes and 997, 998, 999), so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The deep-match test uses a 450-node chain and matches the last three nodes 447, 448, 449 (C++ uses 1000 nodes and 997, 998, 999), so a recursive solution stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>You already know how to test whether two trees are identical. At which nodes of `root` do you need to run that test?</details>

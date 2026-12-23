@@ -24,7 +24,7 @@ Time: O(n) · Space: O(w) where w is the maximum width of the tree
 ## Python
 `def levelOrder(root: TreeNode | None) -> list[list[int]]` in `level_order.py` · Run: `./dsa test 10/level_order --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The right-chain test has 700 nodes and 700 rows (C++ uses 1000), so a recursive depth-bucketing solution also stays under Python's recursion limit (about 1000 frames). An empty tree returns `[]`.
+- The right-chain test has 450 nodes and 450 rows (C++ uses 1000), so a recursive depth-bucketing solution also stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain. An empty tree returns `[]`.
 
 ## Hints
 <details><summary>Hint 1</summary>Which structure visits nodes in the order "all of depth d before any of depth d + 1"?</details>

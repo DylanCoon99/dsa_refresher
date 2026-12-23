@@ -32,7 +32,7 @@ Time: O(n) · Space: O(n)
 ## Python
 `def serialize(root: TreeNode | None) -> str` and `def deserialize(data: str) -> TreeNode | None` in `serialize_tree.py` · Run: `./dsa test 10/serialize_tree --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- `serialize` must return a `str`. The chain tests use 700 nodes (C++ uses 1000) so a recursive serializer stays under Python's recursion limit (about 1000 frames).
+- `serialize` must return a `str`. The chain tests use 450 nodes (C++ uses 1000; the "1000-node chain" in the constraints above is 450 for Python) so a recursive serializer stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>If you write a preorder traversal but also write a marker for every missing child, is the tree determined by that single list? Why is a plain preorder (without markers) not enough?</details>

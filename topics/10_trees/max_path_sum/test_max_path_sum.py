@@ -83,9 +83,9 @@ def test_negative_node_in_the_middle_is_skipped_when_possible():
     assert maxPathSum(build_tree([-1, 5, None, 4])) == 9  # 4 -> 5 without the root
 
 
-def test_skewed_tree_of_700_nodes():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    assert maxPathSum(build_chain(700)) == 244650  # 0 + 1 + ... + 699
+def test_skewed_tree_of_450_nodes():
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    assert maxPathSum(build_chain(450)) == 101025  # 0 + 1 + ... + 449
 
 
 @pytest.mark.parametrize("lo, hi", [(-10, 10), (-10, 2)], ids=["mixed values", "mostly negative values"])

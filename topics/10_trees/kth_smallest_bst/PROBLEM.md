@@ -23,7 +23,7 @@ Time: O(h + k) · Space: O(h) · Where: h = height of the tree.
 ## Python
 `def kthSmallest(root: TreeNode | None, k: int) -> int` in `kth_smallest_bst.py` · Run: `./dsa test 10/kth_smallest_bst --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The right-chain test has 700 nodes (k = 1, 350 and 700; C++ uses 1000 nodes) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The right-chain test has 450 nodes (k = 1, 225 and 450; C++ uses 1000 nodes) so a recursive solution stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>What order do the values come out in during an inorder traversal of a BST?</details>

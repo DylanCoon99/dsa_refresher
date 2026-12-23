@@ -33,6 +33,7 @@ sanitizer build this shows up as a CRASH); prefer an iterative BFS or explicit s
 `def pacificAtlantic(heights: list[list[int]]) -> list[list[int]]` in `pacific_atlantic.py` · Run: `./dsa test 12/pacific_atlantic --py`
 - Return the cells as `[row, col]` pairs in any order; the tests sort them before comparing (a `(row, col)` tuple is also accepted).
 - The Large test is a 300 x 300 grid with height `r + c`, as in C++, and the call must finish in 2 s. A search from every cell is far too slow.
+- The C++ stack-overflow warning applies to Python as a `RecursionError` risk; a plain recursive DFS from the oceans happened not to raise it on the Large test (its search paths stay short), but an iterative BFS or explicit stack does not depend on the visiting order.
 
 ## Hints
 <details><summary>Hint 1</summary>Instead of asking, for every cell, which oceans it reaches, ask which cells each ocean can reach. Where would you start such a search?</details>

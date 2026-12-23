@@ -25,7 +25,7 @@ Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 ## Python
 `def maxPathSum(root: TreeNode) -> int` in `max_path_sum.py` · Run: `./dsa test 10/max_path_sum --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The skewed-tree test has 700 nodes (answer 244650; C++ uses 1000, answer 499500) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The skewed-tree test has 450 nodes (answer 101025; C++ uses 1000, answer 499500) so a recursive solution stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>For a node, what is the best sum of a path that starts at that node and only goes down? Should you ever extend it into a child whose best downward sum is negative?</details>

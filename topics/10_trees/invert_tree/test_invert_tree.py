@@ -57,8 +57,8 @@ def test_randomized_vs_mirror_copy():
 
 
 def test_deep_chain():
-    # 700 (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    r = invertTree(build_chain(700))
+    # 450 (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    r = invertTree(build_chain(450))
     depth = 0
     n = r
     while n is not None:
@@ -66,4 +66,4 @@ def test_deep_chain():
         assert n.val == depth, f"expected {depth} at depth {depth}, got {n.val}"
         depth += 1
         n = n.left
-    assert depth == 700
+    assert depth == 450

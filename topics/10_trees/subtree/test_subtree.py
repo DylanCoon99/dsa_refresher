@@ -47,8 +47,8 @@ def test_all_values_equal():
 
 
 def test_deep_match_at_the_bottom_of_a_long_chain():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    root = build_chain(700)  # 0 -> 1 -> ... -> 699 (right chain)
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    root = build_chain(450)  # 0 -> 1 -> ... -> 449 (right chain)
     # subRoot is an independent copy of the last three nodes.
-    assert isSubtree(root, build_tree([697, None, 698, None, 699])) is True
-    assert isSubtree(root, build_tree([697, None, 698])) is False
+    assert isSubtree(root, build_tree([447, None, 448, None, 449])) is True
+    assert isSubtree(root, build_tree([447, None, 448])) is False

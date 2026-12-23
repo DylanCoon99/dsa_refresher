@@ -24,7 +24,7 @@ Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 ## Python
 `def invertTree(root: TreeNode | None) -> TreeNode | None` in `invert_tree.py` · Run: `./dsa test 10/invert_tree --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The deep-chain test has 700 nodes (C++ uses 1000) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The deep-chain test has 450 nodes (C++ uses 1000) so a recursive solution stays under Python's recursion limit. The "recursion depth is not an issue" remark above is for C++; for Python the deepest case is 450 nodes. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 
 ## Hints
 <details><summary>Hint 1</summary>If you could already mirror both children's subtrees, what is left to do at the current node?</details>

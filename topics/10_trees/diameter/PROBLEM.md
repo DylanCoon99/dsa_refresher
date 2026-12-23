@@ -24,7 +24,7 @@ Recomputing the height of both subtrees at every node costs O(n log n) on a bala
 ## Python
 `def diameterOfBinaryTree(root: TreeNode | None) -> int` in `diameter.py` · Run: `./dsa test 10/diameter --py`
 - `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
-- The chain test has 700 nodes (answer 699; C++ uses 1000) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The chain test has 450 nodes (answer 449; C++ uses 1000) so a recursive solution stays under Python's recursion limit. These sizes leave room for about two Python frames per recursion level (a generator expression inside the recursive step, or a helper that calls back, adds frames per level and can exceed Python's limit of 1000), so keep the recursive step plain.
 - The Large test is a balanced tree of 2·10^5 nodes, as in C++; running a BFS from every node is far too slow for it.
 
 ## Hints

@@ -31,6 +31,7 @@ approach.
 - Each prerequisite is a two-element list `[a, b]`. Return a real `bool`; the tests compare with `is True` / `is False`.
 - The tests brute-force the random cases over permutations of at most 7 courses (C++ also uses 7).
 - The Large test uses 10^5 courses and a chain of 10^5 - 1 prerequisites, then closes it into one cycle, as in C++. Each call must finish in 2 s; sweeping all courses again and again until nothing changes is far too slow.
+- A recursive DFS over the 10^5-long chain raises `RecursionError` in Python (the default limit is 1000 frames), so use an iterative approach (Kahn's algorithm or an explicit stack).
 
 ## Hints
 <details><summary>Hint 1</summary>Draw an arrow from each prerequisite to the course that needs it. When is it impossible to finish all courses in terms of this graph?</details>

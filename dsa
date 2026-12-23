@@ -1,5 +1,5 @@
 #!/bin/bash
-# dsa: build, run, and manage the C++ DSA exercises. Run `./dsa help` for usage.
+# dsa: build, run, and manage the DSA exercises (C++, or Python with --py). Run `./dsa help` for usage.
 # Must stay compatible with macOS's /bin/bash 3.2 (no associative arrays, no ${x,,}).
 set -u
 
@@ -21,6 +21,7 @@ usage() {
 Usage:
   ./dsa test <topic>[/<exercise>] [--py] [--solution]   build and run tests
   ./dsa list [topic]                             show exercise status (C++ and Python)
+                                                 (--py / --cpp accepted and ignored)
   ./dsa reset <topic>/<exercise> [--py]          back up your attempt and restore the stub
   ./dsa verify [topic] [--starters] [--cpp|--py] run the tests against the reference solutions
   ./dsa help
@@ -37,6 +38,8 @@ Examples:
   ./dsa test 02/two_sum
   ./dsa test 8
   ./dsa test 02/two_sum --solution
+  ./dsa test 02/two_sum --py
+  ./dsa verify 02 --py
 EOF
 }
 
@@ -241,6 +244,8 @@ run_one_py() { # <topic> <exercise> <ex|sol> <verbose 0|1>; sets LAST_RESULT, re
 }
 
 need_pytest() {
+  "$DSA_PYTHON" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)' >/dev/null 2>&1 \
+    || die "Python mode needs Python 3.11 or newer ($DSA_PYTHON is missing or older)"
   "$DSA_PYTHON" -c 'import pytest' >/dev/null 2>&1
 }
 
@@ -309,9 +314,15 @@ cmd_test_py() { # <spec> <topic> <mode>
 }
 
 cmd_list() {
-  local topics t ex hdr state pstate stub
-  if [ $# -ge 1 ]; then
-    topics="$(normalize "$1")"; topics="$(resolve_topic "${topics%%/*}")" || die "no topic matching '$1'"
+  local topics t ex hdr state pstate stub arg spec=""
+  for arg in "$@"; do
+    case "$arg" in
+      --py|--cpp) ;;  # list always shows both languages
+      *) [ -n "$spec" ] || spec="$arg" ;;
+    esac
+  done
+  if [ -n "$spec" ]; then
+    topics="$(normalize "$spec")"; topics="$(resolve_topic "${topics%%/*}")" || die "no topic matching '$spec'"
   else
     topics="$(all_topics)"
   fi

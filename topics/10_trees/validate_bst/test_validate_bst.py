@@ -88,11 +88,11 @@ def test_int_min_and_int_max_values():
     assert isValidBST(build_tree([INT_MAX, None, INT_MAX])) is False
 
 
-def test_skewed_trees_of_700_nodes():
-    # 700 nodes (not 1000 as in C++): a recursive solution needs one Python frame per level.
-    assert isValidBST(build_chain(700)) is True  # 0, 1, 2, ... going right
-    bad = build_chain(700)
-    find_node(bad, 500).val = 3  # breaks the increasing order deep down
+def test_skewed_trees_of_450_nodes():
+    # 450 nodes (not 1000 as in C++): leaves room for about two Python frames per recursion level.
+    assert isValidBST(build_chain(450)) is True  # 0, 1, 2, ... going right
+    bad = build_chain(450)
+    find_node(bad, 300).val = 3  # breaks the increasing order deep down
     assert isValidBST(bad) is False
 
 

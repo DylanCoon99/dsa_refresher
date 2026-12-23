@@ -62,6 +62,8 @@ expect "topic run prints summary"          '0/4 passing'                        
 expect "tab-completed path accepted"       '^FAIL +99_selftest/ok$'              "$("$DSA" test topics/99_selftest/ok/ 2>&1)"
 expect "list shows both columns"           'untouched +untouched +99_selftest/ok' "$("$DSA" list 99)"
 expect "list shows - for missing python"   'untouched +- +99_selftest/broken'    "$("$DSA" list 99)"
+expect "list accepts --py"                 'untouched +untouched +99_selftest/ok' "$("$DSA" list 99 --py 2>&1)"
+expect "list accepts --cpp first"          'untouched +untouched +99_selftest/ok' "$("$DSA" list --cpp 99 2>&1)"
 expect "folder-name topic accepted"        '99_selftest/ok'                      "$("$DSA" list 99_selftest)"
 expect "works from another directory"      'untouched +untouched +99_selftest/ok' "$(cd / && "$DSA" list 99)"
 cp "$S/ok/ok.hpp" "$T/ok/ok.hpp"
