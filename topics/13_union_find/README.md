@@ -1,5 +1,6 @@
 # 13 · Union-Find (Disjoint Sets)
 Run everything: `./dsa test 13` · Status: `./dsa list 13`
+Python: add `--py` to any command, e.g. `./dsa test 13/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `redundant_connection`, `accounts_merge`. Both comfortable → skim Review, do Implement, go to Mastery.

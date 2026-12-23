@@ -1,5 +1,6 @@
 # 12 · Graph Traversal and Topological Sort
 Run everything: `./dsa test 12` · Status: `./dsa list 12`
+Python: add `--py` to any command, e.g. `./dsa test 12/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `rotting_oranges`, `course_schedule_ii`. Both comfortable → skim Review, do Implement, go to Mastery.

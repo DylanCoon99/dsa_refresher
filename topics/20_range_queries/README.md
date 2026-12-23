@@ -1,5 +1,6 @@
 # 20 · Range Query Structures
 Run everything: `./dsa test 20` · Status: `./dsa list 20`
+Python: add `--py` to any command, e.g. `./dsa test 20/<exercise> --py`.
 
 This is an Advanced topic: begin it after the core topics are complete.
 

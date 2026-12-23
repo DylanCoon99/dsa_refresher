@@ -1,5 +1,6 @@
 # 11 · Heaps and Priority Queues
 Run everything: `./dsa test 11` · Status: `./dsa list 11`
+Python: add `--py` to any command, e.g. `./dsa test 11/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `k_closest_points`, `median_finder`. Both comfortable → skim Review, do Implement, go to Mastery.

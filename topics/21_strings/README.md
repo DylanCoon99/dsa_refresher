@@ -1,5 +1,6 @@
 # 21 · String Algorithms
 Run everything: `./dsa test 21` · Status: `./dsa list 21`
+Python: add `--py` to any command, e.g. `./dsa test 21/<exercise> --py`.
 
 This is an Advanced topic: begin it after the core topics are complete.
 

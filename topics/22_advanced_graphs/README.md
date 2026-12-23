@@ -1,5 +1,6 @@
 # 22 · Advanced Graph Topics
 Run everything: `./dsa test 22` · Status: `./dsa list 22`
+Python: add `--py` to any command, e.g. `./dsa test 22/<exercise> --py`.
 
 This is an Advanced topic: begin it after the core topics are complete.
 

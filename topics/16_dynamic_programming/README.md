@@ -1,5 +1,6 @@
 # 16 · Dynamic Programming
 Run everything: `./dsa test 16` · Status: `./dsa list 16`
+Python: add `--py` to any command, e.g. `./dsa test 16/<exercise> --py`.
 
 For every exercise, write the state, transition, base cases and evaluation order as a comment **before** coding.
 

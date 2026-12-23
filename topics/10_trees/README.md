@@ -1,5 +1,6 @@
 # 10 · Trees and Binary Search Trees
 Run everything: `./dsa test 10` · Status: `./dsa list 10`
+Python: add `--py` to any command, e.g. `./dsa test 10/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `validate_bst`, `build_tree_pre_in`. Both comfortable → skim Review, do Implement, go to Mastery.

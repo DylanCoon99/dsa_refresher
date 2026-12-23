@@ -1,5 +1,6 @@
 # 14 · Shortest Paths and Minimum Spanning Trees
 Run everything: `./dsa test 14` · Status: `./dsa list 14`
+Python: add `--py` to any command, e.g. `./dsa test 14/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `network_delay`, `cheapest_flights_k_stops`. Both comfortable → skim Review, do Implement, go to Mastery.

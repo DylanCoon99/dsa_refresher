@@ -1,5 +1,6 @@
 # 06 · Stacks, Queues, and Monotonic Structures
 Run everything: `./dsa test 06` · Status: `./dsa list 06`
+Python: add `--py` to any command, e.g. `./dsa test 06/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `daily_temperatures`, `eval_rpn`. Both comfortable → skim Review, do Implement, go to Mastery.

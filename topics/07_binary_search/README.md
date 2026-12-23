@@ -1,5 +1,6 @@
 # 07 · Binary Search
 Run everything: `./dsa test 07` · Status: `./dsa list 07`
+Python: add `--py` to any command, e.g. `./dsa test 07/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `koko_bananas`, `search_rotated`. Both comfortable → skim Review, do Implement, go to Mastery.

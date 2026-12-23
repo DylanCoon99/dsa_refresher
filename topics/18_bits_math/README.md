@@ -1,5 +1,6 @@
 # 18 · Bit Manipulation and Mathematics
 Run everything: `./dsa test 18` · Status: `./dsa list 18`
+Python: add `--py` to any command, e.g. `./dsa test 18/<exercise> --py`.
 
 Overflow is part of this topic. `pow_x_n`'s tests catch negating `INT_MIN` (undefined behavior, which the sanitizer reports as CRASH); `sum_two_integers` only documents the habit of shifting carries in `unsigned`. A correct, standard solution never trips the sanitizer.
 

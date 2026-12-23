@@ -1,5 +1,6 @@
 # 03 · Two Pointers
 Run everything: `./dsa test 03` · Status: `./dsa list 03`
+Python: add `--py` to any command, e.g. `./dsa test 03/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `three_sum`, `container_most_water`. Both comfortable → skim Review, do Implement, go to Mastery.

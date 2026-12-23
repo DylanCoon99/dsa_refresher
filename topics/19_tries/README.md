@@ -1,5 +1,6 @@
 # 19 · Tries
 Run everything: `./dsa test 19` · Status: `./dsa list 19`
+Python: add `--py` to any command, e.g. `./dsa test 19/<exercise> --py`.
 
 This is an Advanced topic: begin it after the core topics are complete.
 

@@ -1,5 +1,6 @@
 # 17 · Greedy Algorithms and Intervals
 Run everything: `./dsa test 17` · Status: `./dsa list 17`
+Python: add `--py` to any command, e.g. `./dsa test 17/<exercise> --py`.
 
 Interval conventions differ by exercise, and each PROBLEM.md states its own. Closed (touching intervals overlap): `merge_intervals`, `insert_interval`, `min_arrows`. Half-open (touching intervals do not overlap): `max_overlap`, `non_overlapping_intervals`, `meeting_rooms_ii`, `car_pooling`.
 

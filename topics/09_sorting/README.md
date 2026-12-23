@@ -1,5 +1,6 @@
 # 09 · Sorting and Selection
 Run everything: `./dsa test 09` · Status: `./dsa list 09`
+Python: add `--py` to any command, e.g. `./dsa test 09/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `sort_colors`, `kth_largest_array`. Both comfortable → skim Review, do Implement, go to Mastery.

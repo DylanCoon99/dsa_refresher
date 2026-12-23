@@ -1,5 +1,6 @@
 # 15 · Backtracking
 Run everything: `./dsa test 15` · Status: `./dsa list 15`
+Python: add `--py` to any command, e.g. `./dsa test 15/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `combination_sum_ii`, `word_search`. Both comfortable → skim Review, do Implement, go to Mastery.

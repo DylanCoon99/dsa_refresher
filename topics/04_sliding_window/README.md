@@ -1,5 +1,6 @@
 # 04 · Sliding Window
 Run everything: `./dsa test 04` · Status: `./dsa list 04`
+Python: add `--py` to any command, e.g. `./dsa test 04/<exercise> --py`.
 
 ## Diagnostic
 Attempt cold (≤ 40 min each): `longest_substring_no_repeat`, `char_replacement`. Both comfortable → skim Review, do Implement, go to Mastery.
