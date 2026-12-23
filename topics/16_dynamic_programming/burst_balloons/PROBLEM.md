@@ -29,6 +29,10 @@ Time: O(n³) · Space: O(n²)
 
 The large test (n = 300) rejects the n! enumeration of bursting orders.
 
+## Python
+`def maxCoins(nums: list[int]) -> int` in `burst_balloons.py` · Run: `./dsa test 16/burst_balloons --py`
+- The Large test uses n = 300 as in C++ and the call must finish in 2 s. Trying every bursting order (n!) times out.
+
 ## Hints
 <details><summary>Hint 1</summary>If you choose the <em>first</em> balloon to burst in a range, the remaining balloons' neighbours change and the two sides are no longer independent. What if you choose the <em>last</em> one to burst in the range instead?</details>
 <details><summary>Hint 2</summary>Pad the array with a <code>1</code> at each end. Let <code>best[i][j]</code> be the maximum coins from bursting everything strictly between <code>i</code> and <code>j</code>. If <code>k</code> is the last one burst there, what are its neighbours at that moment, and which two smaller ranges remain? Fill the table by increasing range length.</details>

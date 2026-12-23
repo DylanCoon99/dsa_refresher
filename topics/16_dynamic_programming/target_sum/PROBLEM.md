@@ -26,6 +26,10 @@ int findTargetSumWays(const std::vector<int>& nums, int target);
 ## Target
 Time: O(n · sum) · Space: O(sum) · Where: n = nums.size(), sum = total of all values in nums.
 
+## Python
+`def findTargetSumWays(nums: list[int], target: int) -> int` in `target_sum.py` · Run: `./dsa test 16/target_sum --py`
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Let <code>P</code> be the sum of the numbers with <code>+</code> and <code>N</code> the sum with <code>-</code>. You know <code>P - N = target</code> and <code>P + N = total</code>. What single subset-sum question does that turn into?</details>
 <details><summary>Hint 2</summary>When is that subset sum impossible regardless of the numbers (parity, sign, size)? And how does a <code>0</code> change the count of subsets with a given sum?</details>

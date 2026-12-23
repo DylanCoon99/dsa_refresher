@@ -26,6 +26,10 @@ Time: O(n · sum) · Space: O(sum) · Where: n = nums.size(), sum = total of all
 
 The large test (n = 200) rejects enumerating all 2ⁿ subsets.
 
+## Python
+`def canPartition(nums: list[int]) -> bool` in `partition_equal_subset.py` · Run: `./dsa test 16/partition_equal_subset --py`
+- The Large tests use n = 200 as in C++; each call must finish in 2 s. Enumerating all 2ⁿ subsets times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Two equal halves means one subset sums to exactly <code>total / 2</code>. When is that impossible right away?</details>
 <details><summary>Hint 2</summary>Let <code>reach[s]</code> say whether some subset of the numbers seen so far sums to <code>s</code>. This is 0/1 knapsack with weight = value: in which direction must you loop over <code>s</code> so each number is used once?</details>

@@ -33,6 +33,10 @@ required.
 - §15.4 (3e) / §14.4 (4e), "Longest common subsequence": the end-of-section exercises ask for an O(n²) and an O(n lg n) algorithm for the longest monotonically increasing subsequence (≈5 min). Attempt them before looking at hints.
 - Skip if: you can describe both approaches and what each array stores.
 
+## Python
+`def lengthOfLIS(nums: list[int]) -> int` in `lis.py` · Run: `./dsa test 16/lis --py`
+- The Large tests use n = 10⁵ (a repeating ramp and a fully increasing list), as in C++; each call must finish in 2 s. The O(n²) DP times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Start with the O(n²) idea: <code>len[i]</code> is the longest increasing subsequence ending at index <code>i</code>. Which earlier indices can it extend?</details>
 <details><summary>Hint 2</summary>Keep <code>tail[k]</code>, the smallest possible last value of an increasing subsequence of length <code>k+1</code>. Is <code>tail</code> sorted? What does binary search on it do for each new number (replace or append), and does "strictly" change which search you need?</details>

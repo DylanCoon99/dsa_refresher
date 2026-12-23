@@ -27,6 +27,10 @@ Time: O(n · W · L) with W words of length at most L (or O(n · L) with a hash 
 
 The large test is a string where the cache-free recursion explores exponentially many splits before failing.
 
+## Python
+`def wordBreak(s: str, wordDict: list[str]) -> bool` in `word_break.py` · Run: `./dsa test 16/word_break --py`
+- The Large tests use 150 a's (with and without a trailing `b`) and the dictionary `a`, `aa`, …, `a`×10, as in C++; each call must finish in 2 s. Recursion without a cache times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Let <code>ok[i]</code> mean "the first <code>i</code> characters can be split into words". What does the last word look like, and which earlier <code>ok</code> value does it need?</details>
 <details><summary>Hint 2</summary>If you recurse from the front instead, which position is the state? How many distinct positions are there, compared with how many times a plain recursion reaches them?</details>
