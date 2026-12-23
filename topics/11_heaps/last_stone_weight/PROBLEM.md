@@ -27,6 +27,11 @@ Time: O(n log n) · Space: O(n)
 There is no large test: with n ≤ 30 even re-sorting every round is fast, so the tests cannot tell a
 heap from re-sorting. The target is stated for practice.
 
+## Python
+`def lastStoneWeight(stones: list[int]) -> int` in `last_stone_weight.py` · Run: `./dsa test 11/last_stone_weight --py`
+- `heapq` is allowed but is a min-heap: store negated weights to get the heaviest stone first.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Every round needs the two largest elements of a collection that keeps changing. Which structure gives you the maximum quickly while allowing insertions?</details>
 <details><summary>Hint 2</summary>After a smash, where does the leftover stone go? What is your stopping condition for the loop, and what do you return when the heap ends up empty?</details>

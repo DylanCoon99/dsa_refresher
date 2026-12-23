@@ -39,6 +39,13 @@ the target is stated here instead.
 - §6.5 (3e) / §6.5 (4e), "Priority queues": the operations a priority queue supports and how a heap implements them.
 - Skip if: you can say which heap operations you need here and what each costs.
 
+## Python
+`class MedianFinder` with `addNum(self, num: int) -> None` and `findMedian(self) -> float` in `median_finder.py` · Run: `./dsa test 11/median_finder --py`
+- `findMedian` must return a `float`; the tests check this.
+- Python ints do not overflow, so the overflow remark in the Problem section does not apply; the cases at `-2**31` and `2**31 - 1` stay as value checks.
+- `heapq` is allowed and is a min-heap: keep the smaller half as negated values to use it as a max-heap.
+- The Large test uses 10^5 adds, each followed by a query, as in C++; sorting on every query is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>The median sits at the boundary between the smaller half and the larger half. Which half would you like quick access to the largest element of, and which to the smallest?</details>
 <details><summary>Hint 2</summary>Keep the smaller half in a max-heap and the larger half in a min-heap. What size relationship between the two heaps must hold after every insert, and how do you restore it when it breaks?</details>

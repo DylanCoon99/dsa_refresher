@@ -38,6 +38,12 @@ Time: O(log k) per `add` (the constructor is O(m log k) for m initial values) ·
 The large test (k = 10⁴, 10⁵ adds) rejects re-sorting or re-scanning the whole collection on
 every `add`. It is not designed to tell an O(log k) heap from slower-but-not-quadratic variants.
 
+## Python
+`class KthLargest` with `__init__(self, k: int, nums: list[int])` and `add(self, val: int) -> int` in `kth_largest_stream.py` · Run: `./dsa test 11/kth_largest_stream --py`
+- `heapq` is allowed and is a min-heap, which is what you need here; no negation is required.
+- Python ints do not overflow; the cases at `-2**31` and `2**31 - 1` stay as value checks.
+- The Large test uses k = 10^4, 10^4 initial values and 10^5 adds, as in C++; re-sorting on every `add` is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>You only ever need the k largest values seen so far. What do you do with the others?</details>
 <details><summary>Hint 2</summary>If you keep exactly the k largest in a min-heap, which element of the heap is the answer, and which element is the next one to be evicted?</details>

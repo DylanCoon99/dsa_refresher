@@ -26,6 +26,12 @@ Time: O(t) for t tasks (O(t log 26) with a heap) · Space: O(1), at most 26 task
 There is no large test: the input has at most 26 distinct letters, so every sensible approach is
 fast and the tests only check correctness.
 
+## Python
+`def leastInterval(tasks: list[str], n: int) -> int` in `task_scheduler.py` · Run: `./dsa test 11/task_scheduler --py`
+- Each task is a one-character `str` from `'A'` to `'Z'`.
+- If you use a heap, `heapq` is a min-heap: negate the counts to get the largest first.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Only the counts of each letter matter. Which letter is the bottleneck, and what pattern of "frames" of length n + 1 does it force?</details>
 <details><summary>Hint 2</summary>Greedy view: at every time unit, run the available type with the most tasks left. Alternatively, count the idle slots the most frequent type leaves and ask how many other tasks can fill them.</details>

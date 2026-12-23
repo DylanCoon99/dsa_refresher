@@ -50,6 +50,12 @@ to the tests, so the O(n) heapify is something you must verify by reasoning.
 - §6.1–6.3 (3e) / §6.1–6.3 (4e), "Heaps", "Maintaining the heap property" and "Building a heap": the index arithmetic, MAX-HEAPIFY, and the O(n) bound for BUILD-MAX-HEAP. CLRS uses a max-heap; flip the comparisons.
 - Skip if: you can explain why bottom-up heapify is linear.
 
+## Python
+`class MinHeap` with `__init__(self, values: list[int] | None = None)`, `push`, `pop`, `top`, `size`, `empty` in `min_heap.py` · Run: `./dsa test 11/min_heap --py`
+- `MinHeap()` starts empty and `MinHeap(values)` must heapify in O(n). `pop()` and `top()` on an empty heap must raise `IndexError`; the tests check this.
+- Do not use `heapq` (or `sorted`/`list.sort` to fake a heap) in your solution. The tests cannot check this; it is up to you. The tests use `heapq` only as a model.
+- The Large test pushes then pops 2·10^5 values (C++ uses 4·10^5); inserting into a sorted list is far too slow. As in C++, it only uses `push`, so it does not check that the constructor is linear.
+
 ## Hints
 <details><summary>Hint 1</summary>With the root at index 0, where do the children and the parent of index i live? Which two operations restore the heap property: one after adding at the end, one after moving the last element to the root?</details>
 <details><summary>Hint 2</summary>For the constructor, which indices already satisfy the heap property trivially (they have no children)? If you sift down starting from the last index that has a child and walk back to the root, why is the total work O(n) rather than O(n log n)?</details>
