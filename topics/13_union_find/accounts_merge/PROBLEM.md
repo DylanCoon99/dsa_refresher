@@ -27,6 +27,10 @@ An email never appears under two different names.
 ## Target
 Time: O(N · α(N) + N log N) for N total emails · Space: O(N)
 
+## Python
+`def accountsMerge(accounts: list[list[str]]) -> list[list[str]]` in `accounts_merge.py` · Run: `./dsa test 13/accounts_merge --py`
+- Emails are compared and sorted as ordinary Python `str` values. Rows may come back in any order; the tests sort the rows before comparing. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Think of the accounts as the nodes. When should two accounts be joined, and how can you find that out quickly using the emails rather than comparing every pair of accounts?</details>
 <details><summary>Hint 2</summary>Remember which account first claimed each email. When a later account lists an email already claimed, what should happen to the two accounts? After all the joining, how do you group the emails by set and put them in order?</details>

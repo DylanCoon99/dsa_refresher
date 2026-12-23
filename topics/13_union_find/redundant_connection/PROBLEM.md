@@ -22,6 +22,10 @@ The result is the edge exactly as listed in the input (same orientation).
 ## Target
 Time: O(n · α(n)) · Space: O(n)
 
+## Python
+`def findRedundantConnection(edges: list[list[int]]) -> list[int]` in `redundant_connection.py` · Run: `./dsa test 13/redundant_connection --py`
+- Each edge is a two-element list. Return the edge as a list with the same orientation as in the input. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Process the edges in order, keeping track of which nodes are already connected. What does it tell you when an edge joins two nodes that are already connected?</details>
 <details><summary>Hint 2</summary>The first edge that closes a cycle while you scan left to right: is it the last edge of that cycle in the input? Why does that matter for the "last in input" rule?</details>

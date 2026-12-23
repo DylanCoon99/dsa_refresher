@@ -20,6 +20,10 @@ own. The same edge may appear more than once, in either orientation.
 ## Target
 Time: O((n + E) · α(n)) · Space: O(n) · Where: E = number of edges.
 
+## Python
+`def countComponents(n: int, edges: list[list[int]]) -> int` in `count_components.py` · Run: `./dsa test 13/count_components --py`
+- Each edge is a two-element list `[u, v]`. There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Start with n separate groups. What happens to the number of groups each time an edge joins two nodes that are in different groups, and what if they are already in the same group?</details>
 <details><summary>Hint 2</summary>Which structure answers "are these two nodes already together?" and merges two groups cheaply?</details>

@@ -22,6 +22,10 @@ The matrix is symmetric and `isConnected[i][i] == 1` for every `i`.
 ## Target
 Time: O(n² · α(n)) · Space: O(n)
 
+## Python
+`def findCircleNum(isConnected: list[list[int]]) -> int` in `number_of_provinces.py` · Run: `./dsa test 13/number_of_provinces --py`
+- The matrix is a list of lists of `int` (0 or 1). There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>The matrix is an adjacency matrix of an undirected graph. What is a province in graph terms?</details>
 <details><summary>Hint 2</summary>You can count components with a traversal from each unvisited city, or by starting with n groups and merging for every 1 you find. Which one reuses the structure from this topic?</details>

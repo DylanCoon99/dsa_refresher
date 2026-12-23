@@ -55,6 +55,12 @@ rather than relying on the test to prove both heuristics are present.
 - §21.1 (3e) / §19.1 (4e), "Disjoint-set operations": the connected-components application (≈5 min).
 - Skip if: you can explain what each heuristic does to the tree and write `find` and `unite` without looking.
 
+## Python
+`class UnionFind` with `__init__(self, n: int)`, `find`, `unite`, `connected`, `componentCount` and `componentSize` (method names exactly as in the C++ class) in `union_find.py` · Run: `./dsa test 13/union_find --py`
+- `unite` and `connected` must return real `bool`s; the tests compare with `is True` / `is False`.
+- The Large test builds each chain with 5·10^5 elements (not 10^6) and calls `find(0)` 5·10^5 times, once per chain direction. Each direction must finish in 2 s. With no heuristics, one of the two directions builds a path of length 5·10^5 and times out.
+- Python's default recursion limit is about 1000, so a recursive `find` that is not protected by union by size or rank raises `RecursionError` on the long chain. Write `find` iteratively.
+
 ## Hints
 <details><summary>Hint 1</summary>Store each element's parent in an array, with a root being its own parent. What does <code>find</code> do, and what single assignment performs a union?</details>
 <details><summary>Hint 2</summary>Which root should become the child when two trees merge, so that trees stay shallow? And after <code>find</code> walks up to the root, what could you change on the way so the next <code>find</code> is cheaper?</details>
