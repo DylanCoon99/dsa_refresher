@@ -37,7 +37,7 @@ The large test (100 items, capacity 10⁴) rejects the 2ⁿ subset enumeration.
 
 ## Python
 `def knapsackMemo(weights: list[int], values: list[int], capacity: int) -> int` and `def knapsackTab(weights: list[int], values: list[int], capacity: int) -> int` in `knapsack_01.py` · Run: `./dsa test 16/knapsack_01 --py`
-- The Large tests use 100 items and capacity 10⁴ for both functions; each call must finish in 2 s. A recursive memo is at most `n` ≤ 100 calls deep; `functools.cache` is allowed. Enumerating all 2ⁿ subsets times out.
+- The Large tests use 100 items and capacity 10⁴ for both functions; each call must finish in 2 s. A recursive memo is at most `n` ≤ 100 levels deep, which leaves room for about two Python frames per level; styles that add frames per level (a generator expression inside the recursive step, or a helper that calls back) double the depth, so keep the recursive step a plain loop, or use `knapsackTab` for big inputs. `functools.cache` is allowed. Enumerating all 2ⁿ subsets times out.
 
 ## Hints
 <details><summary>Hint 1</summary>For the tabulated version, one 1-D array <code>best[w]</code> (the best value with capacity <code>w</code>) is enough if you process the items one at a time and iterate the capacity <b>downward</b> from <code>capacity</code> to the item's weight. Why would iterating upward let an item be used twice?</details>

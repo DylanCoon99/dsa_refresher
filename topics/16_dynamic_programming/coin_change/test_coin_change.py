@@ -82,10 +82,10 @@ def test_large_input_tab():
 
 
 def test_large_input_memo():
-    # Smaller than the Tab sizes so that a recursive memo stays within Python's recursion depth.
+    # Smaller than the Tab sizes: even a memo that uses two Python frames per level stays under the recursion limit.
     with assert_fast(2.0):
-        got = coinChangeMemo([1, 2, 5], 700)
-    assert got == 140
+        got = coinChangeMemo([1, 2, 5], 450)
+    assert got == 90
     with assert_fast(2.0):
-        got = coinChangeMemo([2, 4, 6], 699)
+        got = coinChangeMemo([2, 4, 6], 449)
     assert got == -1

@@ -95,12 +95,12 @@ def test_large_input_tab():
 
 
 def test_large_input_memo():
-    # |a| + |b| = 700, so a recursive memo stays within Python's recursion depth.
-    a, b = "a" * 175 + "c" * 175, "b" * 175 + "c" * 175
+    # |a| + |b| <= 450, so even a memo that uses two Python frames per level stays under the recursion limit.
+    a, b = "a" * 112 + "c" * 112, "b" * 112 + "c" * 112
     with assert_fast(2.0):
         got = lcsMemo(a, b)
-    assert got == 175
-    a, b = alternating("ab", 350), alternating("ba", 350)
+    assert got == 112
+    a, b = alternating("ab", 225), alternating("ba", 225)
     with assert_fast(2.0):
         got = lcsMemo(a, b)
-    assert got == 349
+    assert got == 224
