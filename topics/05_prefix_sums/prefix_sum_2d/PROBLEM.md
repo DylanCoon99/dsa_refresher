@@ -36,6 +36,10 @@ Grid:
 ## Target
 Time: O(rows · cols) to build, O(1) per query · Space: O(rows · cols)
 
+## Python
+`class PrefixSum2D` with `__init__(self, grid: list[list[int]])` and `def sumRegion(self, r1: int, c1: int, r2: int, c2: int) -> int` in `prefix_sum_2d.py` · Run: `./dsa test 05/prefix_sum_2d --py`
+- Python ints do not overflow, so the C++ `long long` requirement does not apply. The large-value cases (cells near 2³¹ − 1 and −2³¹, and region sums above 2³¹ − 1) are kept as value checks.
+
 ## Hints
 <details><summary>Hint 1</summary>Define P[i][j] as the sum of the whole rectangle from the top-left corner to (i-1, j-1). How could you fill P with one pass over the grid?</details>
 <details><summary>Hint 2</summary>A query rectangle is a big corner rectangle minus two strips. What happens to the overlap of the two strips, and how do you correct for it?</details>

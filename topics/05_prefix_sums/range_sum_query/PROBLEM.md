@@ -24,6 +24,9 @@ Implement `NumArray`, built once from a fixed list of integers and then queried 
 ## Target
 Time: O(n) to build, O(1) per query · Space: O(n)
 
+## Python
+`class NumArray` with `__init__(self, nums: list[int])` and `def sumRange(self, left: int, right: int) -> int` in `range_sum_query.py` · Run: `./dsa test 05/range_sum_query --py`
+
 ## Hints
 <details><summary>Hint 1</summary>If you knew the sum of the first k elements for every k, what would the sum of a middle block be?</details>
 <details><summary>Hint 2</summary>Can a block sum be written as the difference of two prefix sums? Which two?</details>

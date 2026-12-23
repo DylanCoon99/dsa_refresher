@@ -35,6 +35,9 @@ Matrix:
 ## Target
 Time: O(rows · cols) to build, O(1) per query · Space: O(rows · cols)
 
+## Python
+`class NumMatrix` with `__init__(self, matrix: list[list[int]])` and `def sumRegion(self, row1: int, col1: int, row2: int, col2: int) -> int` in `range_sum_query_2d.py` · Run: `./dsa test 05/range_sum_query_2d --py`
+
 ## Hints
 <details><summary>Hint 1</summary>Let P[i][j] be the sum of the top-left i-by-j block. How do P[i-1][j], P[i][j-1], P[i-1][j-1] and the cell itself combine to give P[i][j]?</details>
 <details><summary>Hint 2</summary>The query rectangle is the big corner block minus the strip above it and the strip to its left. Which part did you subtract twice?</details>

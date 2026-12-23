@@ -24,6 +24,9 @@ Time: O(n) · Space: O(n)
 The constraints are small enough that an O(n²) scan finishes quickly, so the tests cannot
 force O(n). Treat O(n) as the requirement anyway: it is the whole point of the exercise.
 
+## Python
+`def subarraySum(nums: list[int], k: int) -> int` in `subarray_sum_k.py` · Run: `./dsa test 05/subarray_sum_k --py`
+
 ## Hints
 <details><summary>Hint 1</summary>Let prefix[j] be the sum of the first j elements. A subarray i..j-1 sums to k exactly when which two prefix values differ by k?</details>
 <details><summary>Hint 2</summary>As you move right, how many earlier prefixes equal (current prefix − k)? Can a hash map of prefix-sum counts answer that in O(1), and what should it contain before you start?</details>

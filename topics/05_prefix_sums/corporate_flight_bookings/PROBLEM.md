@@ -23,6 +23,10 @@ of seats reserved on flight `i`, summed over all bookings.
 ## Target
 Time: O(n + number of bookings) · Space: O(n)
 
+## Python
+`def corpFlightBookings(bookings: list[list[int]], n: int) -> list[int]` in `corporate_flight_bookings.py` · Run: `./dsa test 05/corporate_flight_bookings --py`
+- Each booking is a list `[first, last, seats]`.
+
 ## Hints
 <details><summary>Hint 1</summary>Adding `seats` to every flight in a range one by one costs O(range length) per booking. Could you instead record only where the extra seats start and where they stop?</details>
 <details><summary>Hint 2</summary>If diff[i] is "how much does flight i differ from flight i-1", what does a running sum over diff give you, and which two entries does one booking touch?</details>

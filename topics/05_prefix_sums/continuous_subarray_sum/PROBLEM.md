@@ -21,6 +21,10 @@ as a multiple of `k`, so a subarray summing to `0` qualifies. Return `true` if o
 ## Target
 Time: O(n) · Space: O(min(n, k))
 
+## Python
+`def checkSubarraySum(nums: list[int], k: int) -> bool` in `continuous_subarray_sum.py` · Run: `./dsa test 05/continuous_subarray_sum --py`
+- Return a real `bool`: the tests compare with `is True` / `is False`.
+
 ## Hints
 <details><summary>Hint 1</summary>If two prefix sums leave the same remainder when divided by k, what can you say about the block between them?</details>
 <details><summary>Hint 2</summary>The block must have length at least 2. What should you store in the map for each remainder so that this check is easy, and which remainder is "already seen" before any element is read?</details>
