@@ -25,6 +25,10 @@ Time: O(n) · Space: O(1)
 
 The large test makes a search that tries every possible jump from every index (up to n · 10⁴ work) time out.
 
+## Python
+`def canJump(nums: list[int]) -> bool` in `jump_game.py` · Run: `./dsa test 17/jump_game --py`
+- The Large test uses n = 10⁵ and values of 10⁴ as in C++; each call must finish in 2 s. Marking every index reachable by trying every jump length from every reachable index (n · 10⁴ work) times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Instead of tracking which exact indices are reachable, track one number while scanning left to right. What is it?</details>
 <details><summary>Hint 2</summary>If the scan reaches an index beyond the farthest position you could have reached so far, what does that tell you?</details>

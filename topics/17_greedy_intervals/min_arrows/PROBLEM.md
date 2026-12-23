@@ -29,6 +29,11 @@ Computing `a - b` for two coordinates can overflow; compare with `<` instead of 
 ## Target
 Time: O(n log n) · Space: O(1) extra beyond sorting
 
+## Python
+`def findMinArrowShots(points: list[list[int]]) -> int` in `min_arrows.py` · Run: `./dsa test 17/min_arrows --py`
+- Ignore the remarks in this file about `int` overflow and using `<` instead of subtraction: Python integers do not overflow. The cases with coordinates `-2³¹` and `2³¹ − 1` are plain value checks.
+- Spans are `[xstart, xend]` lists, closed as described above. There is no Large test in Python or C++.
+
 ## Hints
 <details><summary>Hint 1</summary>Sort the balloons by their right end. Where is the best place to shoot the first arrow?</details>
 <details><summary>Hint 2</summary>After placing an arrow at the right end of the first balloon, which following balloons does it already burst? When does the next arrow become necessary?</details>

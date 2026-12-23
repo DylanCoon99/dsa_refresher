@@ -30,6 +30,11 @@ Time: O(n log n) · Space: O(n) for the output
 
 The large test makes "merge any overlapping pair, repeat until nothing changes" (O(n²) or worse) time out.
 
+## Python
+`def merge(intervals: list[list[int]]) -> list[list[int]]` in `merge_intervals.py` · Run: `./dsa test 17/merge_intervals --py`
+- Intervals are `[start, end]` lists, closed as described above. The tests compare against lists of `[start, end]` lists, so return lists, not tuples.
+- The Large test uses 10⁵ shuffled intervals as in C++ and the call must finish in 2 s. Repeatedly merging any overlapping pair until nothing changes times out.
+
 ## Hints
 <details><summary>Hint 1</summary>If the intervals were sorted by start, which single earlier interval could the next one possibly overlap?</details>
 <details><summary>Hint 2</summary>Keep the interval you are currently building. When the next start is at most its end, how does the end change? When it is larger, what must you do with the current one?</details>

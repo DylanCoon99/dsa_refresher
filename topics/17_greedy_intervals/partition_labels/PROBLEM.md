@@ -22,6 +22,10 @@ std::vector<int> partitionLabels(const std::string& s);
 ## Target
 Time: O(n) · Space: O(1) (26 letters)
 
+## Python
+`def partitionLabels(s: str) -> list[int]` in `partition_labels.py` · Run: `./dsa test 17/partition_labels --py`
+- There is no Large test in Python or C++. The longest input is 1000 identical letters.
+
 ## Hints
 <details><summary>Hint 1</summary>For each letter, where is its last occurrence? A piece containing a letter must reach at least that far.</details>
 <details><summary>Hint 2</summary>As you scan, keep the farthest "last occurrence" of every letter seen in the current piece. When does the scan position equal that farthest end?</details>

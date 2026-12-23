@@ -26,6 +26,10 @@ and one that starts at time `t` do **not** overlap, so they can share a room. An
 ## Target
 Time: O(n log n) · Space: O(n)
 
+## Python
+`def minMeetingRooms(intervals: list[list[int]]) -> int` in `meeting_rooms_ii.py` · Run: `./dsa test 17/meeting_rooms_ii --py`
+- Meetings are `[start, end]` lists, half-open as described above. There is no Large test in Python or C++.
+
 ## Hints
 <details><summary>Hint 1</summary>The number of rooms needed equals the largest number of meetings running at the same moment. How can you find that number?</details>
 <details><summary>Hint 2</summary>Sort the starts and the ends separately and walk through them, or keep a min-heap of the end times of the meetings in progress. What should happen when the next meeting starts exactly when the earliest one ends?</details>

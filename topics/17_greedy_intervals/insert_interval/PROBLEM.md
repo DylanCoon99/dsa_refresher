@@ -27,6 +27,10 @@ touch.
 ## Target
 Time: O(n) · Space: O(n) for the output
 
+## Python
+`def insert(intervals: list[list[int]], newInterval: list[int]) -> list[list[int]]` in `insert_interval.py` · Run: `./dsa test 17/insert_interval --py`
+- Intervals are `[start, end]` lists, closed as described above. There is no Large test in Python or C++; the tests check exact results, so return a list of `[start, end]` lists.
+
 ## Hints
 <details><summary>Hint 1</summary>The list is sorted, so the intervals fall into three groups relative to the new one: entirely before it, overlapping it, entirely after it. How do you recognize each group?</details>
 <details><summary>Hint 2</summary>For the overlapping group, what are the start and end of the single interval that replaces them all?</details>

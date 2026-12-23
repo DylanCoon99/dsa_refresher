@@ -29,6 +29,10 @@ Time: O(n) · Space: O(1)
 
 The large test makes simulating the trip from every station (O(n²)) time out.
 
+## Python
+`def canCompleteCircuit(gas: list[int], cost: list[int]) -> int` in `gas_station.py` · Run: `./dsa test 17/gas_station --py`
+- The Large test uses n = 10⁵ as in C++ and the call must finish in 2 s. Simulating the trip from every station (O(n²)) times out.
+
 ## Hints
 <details><summary>Hint 1</summary>If the total gas is less than the total cost, can any start work? And if it is at least the total cost, can you be sure a start exists?</details>
 <details><summary>Hint 2</summary>Suppose you start at A and first run dry on the leg to station B. Could any station strictly between A and B have worked as a start? Where should you try next?</details>

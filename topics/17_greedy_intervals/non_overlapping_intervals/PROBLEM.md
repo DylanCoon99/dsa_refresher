@@ -33,6 +33,11 @@ The large test makes an O(n²) dynamic program over the sorted intervals time ou
   set of compatible intervals; the answer is n minus that). Read the greedy-choice theorem statement (≈15 min).
 - Skip if: you can state why sorting by end time is safe.
 
+## Python
+`def eraseOverlapIntervals(intervals: list[list[int]]) -> int` in `non_overlapping_intervals.py` · Run: `./dsa test 17/non_overlapping_intervals --py`
+- Intervals are `[start, end]` lists, half-open as described above.
+- The Large tests use n = 10⁵ intervals as in C++ (a shuffled chain, and all identical), and each call must finish in 2 s. An O(n²) dynamic program over the sorted intervals times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Removing the fewest intervals is the same as keeping the most. Which interval should you commit to first if you want to leave the most room for the others?</details>
 <details><summary>Hint 2</summary>Sort by end time. Keep an interval whenever it starts at or after the end of the last one you kept; what do you do otherwise?</details>
