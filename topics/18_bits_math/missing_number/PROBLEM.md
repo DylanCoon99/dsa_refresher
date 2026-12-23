@@ -18,6 +18,9 @@ that range is absent. Return it.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def missingNumber(nums: list[int]) -> int` in `missing_number.py` · Run: `./dsa test 18/missing_number --py`
+
 ## Hints
 <details><summary>Hint 1</summary>If nothing were missing, you would have exactly the numbers 0..n. What is their sum? What is their XOR?</details>
 <details><summary>Hint 2</summary>What happens if you XOR every index and every value together, including the index n?</details>

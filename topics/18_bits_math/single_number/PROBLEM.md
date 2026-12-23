@@ -19,6 +19,10 @@ Return that value. Aim for linear time and no extra memory proportional to `n`.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def singleNumber(nums: list[int]) -> int` in `single_number.py` · Run: `./dsa test 18/single_number --py`
+- Values are signed 32-bit values, including -2³¹. Python's `^` works on negative ints as expected, so no masking is needed.
+
 ## Hints
 <details><summary>Hint 1</summary>What is x ^ x? What is x ^ 0? Does the order in which you XOR values matter?</details>
 <details><summary>Hint 2</summary>If you XOR the whole list together, what happens to each pair?</details>

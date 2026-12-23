@@ -24,6 +24,11 @@ Beware: `-n` overflows `int` when `n == INT_MIN`. Widen to `long long` before ne
 ## Target
 Time: O(log |n|) · Space: O(1)
 
+## Python
+`def myPow(x: float, n: int) -> float` in `pow_x_n.py` · Run: `./dsa test 18/pow_x_n --py`
+- `n` is any integer in [−2³¹, 2³¹ − 1]. Python ints never overflow, but `n = -2**31` is still tested as a value case (the loop must stop after about 32 steps, not 2³¹).
+- The Large test makes 20 000 calls at `n = 2**31 - 1` (C++ makes 10⁶; plain Python is slower per call), plus one call with base 1 + 2⁻³⁰, all within 2 s. Multiplying `|n|` times needs about 2·10⁹ steps per call and times out. The random cases compare against `x ** n` within 1e-9 relative error.
+
 ## Hints
 <details><summary>Hint 1</summary>x¹⁰ = (x⁵)². What is the cost if you can always halve the exponent?</details>
 <details><summary>Hint 2</summary>For a negative exponent, which value do you raise to which positive power? What is the value of `-n` when `n` is the smallest `int`, and which type avoids that?</details>

@@ -16,6 +16,10 @@ Given a 32-bit unsigned integer `n`, return how many of its bits are set to 1 (i
 ## Target
 Time: O(number of set bits) (or O(32)) · Space: O(1)
 
+## Python
+`def hammingWeight(n: int) -> int` in `hamming_weight.py` · Run: `./dsa test 18/hamming_weight --py`
+- `n` is a non-negative Python `int` with 0 ≤ n < 2³². The tests never pass negatives or larger values.
+
 ## Hints
 <details><summary>Hint 1</summary>What does `n & (n - 1)` do to the lowest set bit of `n`? Try it on `1011` and on `1000`.</details>
 <details><summary>Hint 2</summary>If one step removes exactly one set bit, how many steps does it take to reach 0?</details>
