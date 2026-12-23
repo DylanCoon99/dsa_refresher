@@ -24,6 +24,9 @@ Time: O(n) · Space: O(n)
 - §11.2 (3e) / §11.2 (4e), "Hash tables": read the intro and the theorem statements on expected search time with chaining. Skip the proofs.
 - Skip if: you can explain why a hash-map lookup is O(1) on average but O(n) in the worst case.
 
+## Python
+`def twoSum(nums: list[int], target: int) -> list[int]` in `two_sum.py` · Run: `./dsa test 02/two_sum --py`
+
 ## Hints
 <details><summary>Hint 1</summary>For a fixed j, which value would nums[i] have to be?</details>
 <details><summary>Hint 2</summary>Can you remember the values you've already passed so that question becomes an O(1) lookup?</details>
