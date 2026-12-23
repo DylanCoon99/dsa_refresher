@@ -24,6 +24,11 @@ Return the **smallest** `k` such that she can finish every pile within `h` hours
 ## Target
 Time: O(n · log(max pile)) · Space: O(1)
 
+## Python
+`def minEatingSpeed(piles: list[int], h: int) -> int` in `koko_bananas.py` · Run: `./dsa test 07/koko_bananas --py`
+- Python ints do not overflow, so the 64-bit accumulator remark in Constraints does not apply. The huge-pile cases (10^9) stay as ordinary value checks.
+- The Large test uses 10^4 piles of 10^9, as in C++; trying speeds 1, 2, 3, ... one by one is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>If speed k is fast enough, is every larger speed fast enough too? What does that monotonic yes/no pattern let you do over the range of speeds?</details>
 <details><summary>Hint 2</summary>What are the smallest and largest speeds worth trying? Write a function hours(k) first, and think about what type it should return if k is small and the piles are huge.</details>

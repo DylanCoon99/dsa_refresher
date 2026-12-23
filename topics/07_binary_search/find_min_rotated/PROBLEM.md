@@ -19,6 +19,9 @@ A strictly increasing array of distinct integers was rotated: its last `r` eleme
 ## Target
 Time: O(log n) · Space: O(1)
 
+## Python
+`def findMin(nums: list[int]) -> int` in `find_min_rotated.py` · Run: `./dsa test 07/find_min_rotated --py`
+
 ## Hints
 <details><summary>Hint 1</summary>Compare nums[mid] with the last element nums[hi]. Which side of mid can the minimum be on in each case?</details>
 <details><summary>Hint 2</summary>If nums[mid] is smaller than nums[hi], could mid itself be the minimum? So should you set hi = mid or hi = mid − 1?</details>

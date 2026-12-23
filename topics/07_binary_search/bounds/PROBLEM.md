@@ -29,6 +29,11 @@ Time: O(log n) · Space: O(1)
 - §2.1 (3e) / §2.1 (4e), "Insertion sort": read only the loop-invariant discussion (initialization, maintenance, termination).
 - Skip if: you can state your loop's invariant precisely.
 
+## Python
+`def lowerBound(a: list[int], x: int) -> int` and `def upperBound(a: list[int], x: int) -> int` in `bounds.py` · Run: `./dsa test 07/bounds --py`
+- Both return an index (`int`), equal to `len(a)` when nothing qualifies.
+- Do not use the `bisect` module in your solution; this is not enforced. The tests import `bisect_left` / `bisect_right` only as the reference to compare against.
+
 ## Hints
 <details><summary>Hint 1</summary>Keep a half-open range [lo, hi) of indices that might still hold the answer. What is true of everything left of lo, and everything at or right of hi?</details>
 <details><summary>Hint 2</summary>The two functions differ by a single comparison. Which one of "a[mid] < x" and "a[mid] <= x" belongs to which function, and which half do you discard in each case?</details>

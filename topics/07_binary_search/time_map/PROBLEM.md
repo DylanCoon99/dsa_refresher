@@ -24,6 +24,10 @@ Implement a class `TimeMap` that stores several values per key, each tagged with
 ## Target
 Time: O(1) per `set` and O(log k) per `get`, where k is the number of entries for that key · Space: O(total entries)
 
+## Python
+`class TimeMap` with `set(key, value, timestamp)` and `get(key, timestamp)` in `time_map.py` (`get` returns `""` when nothing qualifies) · Run: `./dsa test 07/time_map --py`
+- The Large test times 10^5 `set` calls plus 10^5 `get` calls together (limit 2 s); scanning a key's entries linearly on every `get` is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Because timestamps only increase per key, what order is each key's list of entries already in?</details>
 <details><summary>Hint 2</summary>"Largest timestamp ≤ t" is "the entry just before the first timestamp > t". Which of the bound functions from `bounds` finds that position?</details>

@@ -22,6 +22,11 @@ logarithmic Target anyway, since that is the point of the exercise.
 ## Target
 Time: O(log(min(m, n))) · Space: O(1) · Where: m = nums1.size(), n = nums2.size().
 
+## Python
+`def findMedianSortedArrays(nums1: list[int], nums2: list[int]) -> float` in `median_two_sorted.py` · Run: `./dsa test 07/median_two_sorted --py`
+- Return a `float`. Python ints do not overflow, so the overflow remark in Constraints does not apply; the cases at `-2**31` and `2**31 - 1` stay as value checks.
+- As in C++, the tests cannot tell O(log(min(m, n))) from O(m + n).
+
 ## Hints
 <details><summary>Hint 1</summary>The median splits the combined values into a left half and a right half of (nearly) equal size, with everything on the left ≤ everything on the right. If you take i elements from nums1 for the left half, how many must come from nums2?</details>
 <details><summary>Hint 2</summary>The split is valid when the largest value on each array's left side is ≤ the smallest value on the other array's right side. Can you binary-search i on the shorter array, deciding which way to move from those two comparisons?</details>

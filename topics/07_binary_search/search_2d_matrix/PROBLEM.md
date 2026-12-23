@@ -19,6 +19,10 @@ Return `true` if `target` appears anywhere in the grid, else `false`.
 ## Target
 Time: O(log(m·n)) · Space: O(1) · Where: m = number of rows, n = number of columns.
 
+## Python
+`def searchMatrix(matrix: list[list[int]], target: int) -> bool` in `search_2d_matrix.py` · Run: `./dsa test 07/search_2d_matrix --py`
+- The tests compare with `is True` / `is False`, so return a real `bool`, not `0`/`1` or another truthy value.
+
 ## Hints
 <details><summary>Hint 1</summary>If you read the grid row by row, left to right, what kind of sequence do you get?</details>
 <details><summary>Hint 2</summary>Can you binary-search positions 0 .. m·n−1 and convert a position back to a row and a column with / and %, without building the flat array?</details>

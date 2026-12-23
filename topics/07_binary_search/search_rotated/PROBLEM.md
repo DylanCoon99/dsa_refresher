@@ -19,6 +19,9 @@ the rotated array `nums`, or `-1` if it is absent. r = 0 is allowed.
 ## Target
 Time: O(log n) · Space: O(1)
 
+## Python
+`def search(nums: list[int], target: int) -> int` in `search_rotated.py` · Run: `./dsa test 07/search_rotated --py`
+
 ## Hints
 <details><summary>Hint 1</summary>After you pick mid, at least one of the halves [lo, mid] and [mid, hi] is sorted in the ordinary way. How can you tell which one by comparing two values?</details>
 <details><summary>Hint 2</summary>Once you know which half is sorted, can you check in O(1) whether target lies inside it, and so decide which half to keep?</details>
