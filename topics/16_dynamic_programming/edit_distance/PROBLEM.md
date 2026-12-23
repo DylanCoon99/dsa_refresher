@@ -30,6 +30,10 @@ The large test (500 × 500) rejects the cache-free three-way recursion, which is
 - Ch. 15 (3e) / Ch. 14 (4e), "Dynamic Programming": the end-of-chapter problem "Edit distance" (≈10 min). Set up the recurrence yourself before reading further.
 - Skip if: you can write the recurrence for `dist(i, j)` including what each of the three operations corresponds to.
 
+## Python
+`def minDistance(word1: str, word2: str) -> int` in `edit_distance.py` · Run: `./dsa test 16/edit_distance --py`
+- The Large tests use strings of length 500 as in C++; each call must finish in 2 s. The three-way recursion without a cache times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Let <code>d[i][j]</code> be the distance between the first <code>i</code> characters of <code>word1</code> and the first <code>j</code> of <code>word2</code>. What is <code>d[i][0]</code>? What is <code>d[0][j]</code>?</details>
 <details><summary>Hint 2</summary>Look at the last characters. If they are equal, what is free? If not, the last operation is an insert, a delete or a replace; which neighbouring cell does each one come from?</details>
