@@ -29,6 +29,11 @@ The large test (300 x 300) rejects running a separate search from every cell
 (O((rows · cols)²)). On large grids a recursive DFS can also overflow the call stack (under the
 sanitizer build this shows up as a CRASH); prefer an iterative BFS or explicit stack.
 
+## Python
+`def pacificAtlantic(heights: list[list[int]]) -> list[list[int]]` in `pacific_atlantic.py` · Run: `./dsa test 12/pacific_atlantic --py`
+- Return the cells as `[row, col]` pairs in any order; the tests sort them before comparing (a `(row, col)` tuple is also accepted).
+- The Large test is a 300 x 300 grid with height `r + c`, as in C++, and the call must finish in 2 s. A search from every cell is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Instead of asking, for every cell, which oceans it reaches, ask which cells each ocean can reach. Where would you start such a search?</details>
 <details><summary>Hint 2</summary>If water flows downhill from a cell to the ocean, in which direction does the search from the ocean move, and what changes in the "height" condition?</details>

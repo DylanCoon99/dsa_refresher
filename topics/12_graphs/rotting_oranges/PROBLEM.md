@@ -29,6 +29,11 @@ Time: O(rows · cols) · Space: O(rows · cols)
 The large test (300 x 300, rotten oranges in the four corners) rejects running a separate search
 per fresh orange (O((rows · cols)²)).
 
+## Python
+`def orangesRotting(grid: list[list[int]]) -> int` in `rotting_oranges.py` · Run: `./dsa test 12/rotting_oranges --py`
+- The C++ function takes the grid by value. In Python the function receives the caller's list; the tests never reuse a grid after passing it in, so you may modify it.
+- The Large test is a 300 x 300 grid with a rotten orange in each corner, as in C++, and the call must finish in 2 s. A BFS from every fresh orange is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>All rotten oranges spread at the same moment. What does it mean for the starting state of the search that there can be several rotten oranges at time 0?</details>
 <details><summary>Hint 2</summary>How do you know when a minute has passed, and how do you decide between "all fresh oranges rotted" and "some never will"?</details>

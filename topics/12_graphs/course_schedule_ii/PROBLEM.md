@@ -24,6 +24,12 @@ appear in the order. Prerequisite pairs may repeat.
 ## Target
 Time: O(V + E) · Space: O(V + E)
 
+## Python
+`def findOrder(numCourses: int, prerequisites: list[list[int]]) -> list[int]` in `course_schedule_ii.py` · Run: `./dsa test 12/course_schedule_ii --py`
+- Each prerequisite is a two-element list `[a, b]`. Return an empty list `[]` (not `None`) when no order exists; the tests compare with `== []`.
+- The tests check the order's validity, except for the cases that have exactly one valid order (a single course, `[[1, 0]]` and a chain), which are compared exactly.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>If you already know how to decide whether a schedule exists, what extra information do you produce along the way that is itself a valid order?</details>
 <details><summary>Hint 2</summary>How do you tell, once the search ends, that some courses were never released? What does that say about the graph?</details>

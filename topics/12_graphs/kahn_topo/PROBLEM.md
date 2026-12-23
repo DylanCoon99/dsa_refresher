@@ -38,6 +38,12 @@ vertex (O(V · E)).
   reading anything about it.
 - Skip if: you can explain why a graph has a topological order exactly when it has no cycle.
 
+## Python
+`def topoSortKahn(n: int, edges: list[tuple[int, int]]) -> list[int]` in `kahn_topo.py` · Run: `./dsa test 12/kahn_topo --py`
+- Each edge is a `(u, v)` tuple. Return an empty list `[]` (not `None`) when the graph has a cycle; the tests compare with `== []`.
+- The tests brute-force the random cases over permutations of at most 7 vertices (C++ also uses 7).
+- The Large test is a shuffled chain of 10^5 vertices, as in C++, and the call must finish in 2 s. Rescanning every edge to find the next vertex is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Which vertices can safely be placed first? What do you need to know about each vertex to find them quickly, and how does it change when you place one?</details>
 <details><summary>Hint 2</summary>If you run out of vertices with no remaining incoming edges before placing all n, what must be true about the vertices that are left?</details>

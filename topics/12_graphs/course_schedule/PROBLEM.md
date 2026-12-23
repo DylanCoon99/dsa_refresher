@@ -26,6 +26,12 @@ repeatedly rescanning all prerequisites (O(V · E)). A recursive DFS over a 10�
 overflow the call stack (under the sanitizer build this shows up as a CRASH); prefer an iterative
 approach.
 
+## Python
+`def canFinish(numCourses: int, prerequisites: list[list[int]]) -> bool` in `course_schedule.py` · Run: `./dsa test 12/course_schedule --py`
+- Each prerequisite is a two-element list `[a, b]`. Return a real `bool`; the tests compare with `is True` / `is False`.
+- The tests brute-force the random cases over permutations of at most 7 courses (C++ also uses 7).
+- The Large test uses 10^5 courses and a chain of 10^5 - 1 prerequisites, then closes it into one cycle, as in C++. Each call must finish in 2 s; sweeping all courses again and again until nothing changes is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Draw an arrow from each prerequisite to the course that needs it. When is it impossible to finish all courses in terms of this graph?</details>
 <details><summary>Hint 2</summary>Which courses can you take right now, and what changes for the others once you take one?</details>

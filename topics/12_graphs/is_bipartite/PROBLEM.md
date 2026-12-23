@@ -28,6 +28,11 @@ Time: O(V + E) · Space: O(V)
   for exactly this two-coloring problem. Try it yourself first.
 - Skip if: you can explain why a graph is bipartite exactly when it has no odd cycle.
 
+## Python
+`def isBipartite(graph: list[list[int]]) -> bool` in `is_bipartite.py` · Run: `./dsa test 12/is_bipartite --py`
+- Return a real `bool`; the tests compare with `is True` / `is False`.
+- The tests use at most 10 vertices (the 2^n brute force uses at most 9). There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Give a vertex a color, then force each neighbor to the opposite color. What does a conflict tell you? Remember that one search from vertex 0 may not reach every component.</details>
 <details><summary>Hint 2</summary>When you reach a vertex that already has a color, what should you compare it with, and what does a mismatch or a match mean?</details>

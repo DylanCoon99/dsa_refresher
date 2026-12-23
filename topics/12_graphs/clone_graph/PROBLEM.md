@@ -40,6 +40,12 @@ original node, and that the original graph is unchanged. They do not free the cl
 ## Target
 Time: O(V + E) · Space: O(V)
 
+## Python
+`class GraphNode` (`val`, `neighbors`) and `def cloneGraph(node: GraphNode | None) -> GraphNode | None` in `clone_graph.py` · Run: `./dsa test 12/clone_graph --py`
+- `GraphNode` is defined in your `clone_graph.py` (the stub already has it): `GraphNode(val)` makes a node with an empty `neighbors` list. The tests import it from there and build the original graph with it. Keep that constructor.
+- `None` replaces `nullptr`: `cloneGraph(None)` must return `None`. The tests check the same things as in C++: no node shared with the original, matching values and neighbor order, one clone per original, and the original left unchanged.
+- The tests build graphs of at most 9 nodes.
+
 ## Hints
 <details><summary>Hint 1</summary>Copying a node is easy; copying its neighbors is the same problem again. What goes wrong if the graph has a cycle and you copy neighbors naively?</details>
 <details><summary>Hint 2</summary>When you reach a node, how can you tell whether you already created its clone, and where would you look that clone up?</details>

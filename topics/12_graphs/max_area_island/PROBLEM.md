@@ -23,6 +23,11 @@ passed by value, so you may modify your copy.
 ## Target
 Time: O(rows · cols) · Space: O(rows · cols)
 
+## Python
+`def maxAreaOfIsland(grid: list[list[int]]) -> int` in `max_area_island.py` · Run: `./dsa test 12/max_area_island --py`
+- The C++ function takes the grid by value. In Python the function receives the caller's list; the tests never reuse a grid after passing it in, so you may modify it.
+- Cells are the ints `0` and `1`. The tests use grids of at most 8 x 8 and there is no Large test; an iterative search is still the habit to build.
+
 ## Hints
 <details><summary>Hint 1</summary>A single traversal of one island can both mark its cells as seen and count them. What do you do with the counts of different islands?</details>
 <details><summary>Hint 2</summary>If you start a search from every land cell without remembering visited cells, what goes wrong? What is the cheapest way to remember them?</details>

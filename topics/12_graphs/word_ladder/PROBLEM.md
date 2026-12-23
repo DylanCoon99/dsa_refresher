@@ -28,6 +28,11 @@ The large test (5000 words of length 5) rejects comparing every pair of words to
 (O(n² · L)). Instead, file each word under its "wildcard" patterns (the word with one letter
 replaced by `*`); two words are one letter apart exactly when they share a pattern.
 
+## Python
+`def ladderLength(beginWord: str, endWord: str, wordList: list[str]) -> int` in `word_ladder.py` · Run: `./dsa test 12/word_ladder --py`
+- Returns `0` when there is no ladder.
+- The Large test has 5000 distinct words of length 5, as in C++, and the call must finish in 2 s. Comparing every dequeued word with the whole list is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Treat each word as a vertex and connect words that differ in one letter. You want a shortest path in an unweighted graph: which traversal gives that?</details>
 <details><summary>Hint 2</summary>Comparing every word with every other is slow. If you replace one letter of a word with a wildcard, which words land under the same pattern?</details>

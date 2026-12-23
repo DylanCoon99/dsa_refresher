@@ -55,6 +55,12 @@ The large test (a fully open 300 x 300 grid) rejects running a separate search p
   colors (≈10 min; skip the parenthesis theorem and edge classification).
 - Skip if: you can explain why BFS gives shortest paths in an unweighted graph.
 
+## Python
+`def bfsOrder(adj: list[list[int]], start: int) -> list[int]`, `def dfsOrder(adj, start) -> list[int]`, `def gridDistances(grid: list[str], sr: int, sc: int) -> list[list[int]]` and `def countRegions(grid: list[str]) -> int` in `graph_traversal.py` · Run: `./dsa test 12/graph_traversal --py`
+- `Graph` is a `list[list[int]]` adjacency list. A grid is a `list[str]`, one string per row, using `'.'` and `'#'`; index it as `grid[r][c]`. Strings are immutable, so keep your own visited array or distance matrix.
+- The Large tests use a 300 x 300 open grid, as in C++, for `gridDistances` and for `countRegions` separately. A recursive DFS for `countRegions` goes tens of thousands of frames deep there, far past Python's default limit of about 1000, and fails with `RecursionError` (C++ reports a CRASH); that is the intended lesson, so use an iterative BFS or an explicit stack. A per-cell BFS is far too slow.
+- The graph tests are small, so a recursive `dfsOrder` passes them; the explicit stack is still the habit to build.
+
 ## Hints
 <details><summary>Hint 1</summary>Both searches need a "have I seen this vertex?" array. When exactly should a vertex be marked: when it is put in the queue or stack, or when it is taken out? Does the answer differ between BFS and the stack-based DFS?</details>
 <details><summary>Hint 2</summary>A grid is a graph whose neighbors are computed rather than stored. If BFS processes cells in order of distance from the start, what is the distance of a newly discovered cell in terms of the cell that discovered it?</details>
