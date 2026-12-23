@@ -46,6 +46,12 @@ Time: O(h) per operation (h = tree height; O(log n) expected for random keys) ·
 - §12.2–12.3 (3e) / §12.2–12.3 (4e), "Querying a binary search tree" and "Insertion and deletion": TREE-SUCCESSOR, TREE-INSERT, TRANSPLANT, TREE-DELETE (≈20 min).
 - Skip if: you can delete a node with two children from memory.
 
+## Python
+`class BST` with `insert(v) -> bool`, `contains(v) -> bool`, `erase(v) -> bool`, `inorder() -> list[int]` and `size() -> int` in `bst.py` · Run: `./dsa test 10/bst --py`
+- Define your own node class inside `bst.py` (the stub leaves it to you). `insert`/`erase` must return a real `bool`; the tests compare with `is True` / `is False` in most tests.
+- Do not use `sortedcontainers` or any other library tree or ordered structure; the tests cannot detect this, it is an honor-system rule.
+- The destructor and ownership notes are C++-only and are dropped. `size()` stays a method, like C++.
+
 ## Hints
 <details><summary>Hint 1</summary>For erase, first find the node (and its parent, or a pointer to the link that points at it). How many children does it have, and what should its parent's link point to afterwards in the 0- and 1-child cases?</details>
 <details><summary>Hint 2</summary>With two children, which existing node can take this node's place without breaking the ordering? Where does it live, and how many children can it itself have?</details>

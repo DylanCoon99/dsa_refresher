@@ -37,6 +37,12 @@ Time: O(n) · Space: O(h) for the stack in the DFS traversals (O(n) for a chain)
 - §10.4 (3e) / §10.3 (4e), "Representing rooted trees" (≈5 min).
 - Skip if: you can write an inorder walk with an explicit stack and say what the stack holds at each moment.
 
+## Python
+`def preorderIterative(root: TreeNode | None) -> list[int]` (and `inorderIterative`, `postorderIterative`, `levelOrderFlat`) in `tree_traversals.py` · Run: `./dsa test 10/tree_traversals --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The Large tests walk a 10^5-node right chain, as in C++. A recursive traversal needs one Python frame per node and fails them with `RecursionError`; that is the intended lesson (C++ reports it as CRASH). Use an explicit list as a stack and `collections.deque` as the queue.
+- The tests reject recursion only through this deep chain; they cannot detect it otherwise.
+
 ## Hints
 <details><summary>Hint 1</summary>A recursive walk uses the call stack to remember "where to go back to". What would you push onto your own stack to remember the same thing?</details>
 <details><summary>Hint 2</summary>For inorder: keep going left while pushing nodes; when you cannot go left, what do you pop, visit, and then move to? For postorder: how do you know a popped node's right subtree is already finished?</details>

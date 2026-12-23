@@ -23,6 +23,11 @@ tree. Empty vectors give `nullptr`. The tests compare the rebuilt tree with the 
 Time: O(n) with a value → inorder-index lookup · Space: O(n)
 Copying a fresh sub-vector at every level, or searching the inorder range linearly for each root, costs about O(n log n) on a balanced tree and still passes the large test. The large test rejects a hand-written O(n²) scan, but it does not reliably separate a vectorised `std::find` scan from the target; the hash-map index is the target.
 
+## Python
+`def buildTree(preorder: list[int], inorder: list[int]) -> TreeNode | None` in `build_tree_pre_in.py` · Run: `./dsa test 10/build_tree_pre_in --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The Large test is a balanced tree of 10^5 nodes, as in C++ (depth about 17, so recursion is fine). Searching the whole inorder list with `list.index` for every node is too slow for it; the target is a dict from value to inorder index.
+
 ## Hints
 <details><summary>Hint 1</summary>Which element of the preorder is always the root of the current (sub)tree? Once you know the root, what does its position in the inorder tell you about the left subtree?</details>
 <details><summary>Hint 2</summary>Can you avoid slicing vectors by passing index ranges, and avoid searching by looking up each value's inorder index in a hash map built once?</details>

@@ -21,6 +21,12 @@ The path may or may not pass through the root. A single node (or an empty tree) 
 Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 Recomputing the height of both subtrees at every node costs O(n log n) on a balanced tree and still passes the large test; the test only rules out quadratic work on balanced input.
 
+## Python
+`def diameterOfBinaryTree(root: TreeNode | None) -> int` in `diameter.py` · Run: `./dsa test 10/diameter --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The chain test has 700 nodes (answer 699; C++ uses 1000) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+- The Large test is a balanced tree of 2·10^5 nodes, as in C++; running a BFS from every node is far too slow for it.
+
 ## Hints
 <details><summary>Hint 1</summary>For a fixed node, the longest path that bends at that node uses its left height plus its right height. What do you need to know from each child?</details>
 <details><summary>Hint 2</summary>Can the same recursion that returns heights also update a running maximum, so each node is visited once?</details>

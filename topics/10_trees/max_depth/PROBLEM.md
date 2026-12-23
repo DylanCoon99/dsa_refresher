@@ -20,6 +20,11 @@ depth `0`; a single node has depth `1`.
 ## Target
 Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 
+## Python
+`def maxDepth(root: TreeNode | None) -> int` in `max_depth.py` · Run: `./dsa test 10/max_depth --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The skewed-tree tests have 700 nodes (C++ uses 1000), so a recursive solution stays under Python's recursion limit (about 1000 frames). The "1000-node skewed tree" in the constraints above is 700 nodes for Python.
+
 ## Hints
 <details><summary>Hint 1</summary>How does the depth of a tree relate to the depths of its two subtrees?</details>
 <details><summary>Hint 2</summary>What is the depth of an empty subtree, and does choosing that base case let you avoid a special case for leaves?</details>

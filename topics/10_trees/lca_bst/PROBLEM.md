@@ -24,6 +24,11 @@ Tree `{6, 2, 8, 0, 4, 7, 9, null, null, 3, 5}`:
 ## Target
 Time: O(h) · Space: O(1) extra if written iteratively · Where: h = height of the tree.
 
+## Python
+`def lowestCommonAncestor(root: TreeNode | None, p: TreeNode, q: TreeNode) -> TreeNode | None` in `lca_bst.py` · Run: `./dsa test 10/lca_bst --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- Return the ancestor node itself: the tests compare with `is`, so a copy fails. `find_node` in `dsa_helpers` is used by the tests to pick `p` and `q`.
+
 ## Hints
 <details><summary>Hint 1</summary>Compare `p->val` and `q->val` with the current node's value. If both are smaller, which subtree must contain the answer? If both are larger?</details>
 <details><summary>Hint 2</summary>What does it mean for the current node when one target is smaller (or equal) and the other is larger (or equal)?</details>

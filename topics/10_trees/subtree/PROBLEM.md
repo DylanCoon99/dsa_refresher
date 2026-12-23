@@ -24,6 +24,11 @@ Both trees are non-empty (at least one node each).
 ## Target
 Time: O(n · m) simple approach (n and m the node counts) · Space: O(h) · Where: h = height of the main tree.
 
+## Python
+`def isSubtree(root: TreeNode | None, subRoot: TreeNode | None) -> bool` in `subtree.py` · Run: `./dsa test 10/subtree --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The deep-match test uses a 700-node chain and matches the last three nodes 697, 698, 699 (C++ uses 1000 nodes and 997, 998, 999), so a recursive solution stays under Python's recursion limit (about 1000 frames).
+
 ## Hints
 <details><summary>Hint 1</summary>You already know how to test whether two trees are identical. At which nodes of `root` do you need to run that test?</details>
 <details><summary>Hint 2</summary>If the first node with a matching value does not give an identical tree, can a later node with the same value still match?</details>

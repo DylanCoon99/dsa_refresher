@@ -21,6 +21,11 @@ empty outer vector (not one empty row).
 ## Target
 Time: O(n) · Space: O(w) where w is the maximum width of the tree
 
+## Python
+`def levelOrder(root: TreeNode | None) -> list[list[int]]` in `level_order.py` · Run: `./dsa test 10/level_order --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The right-chain test has 700 nodes and 700 rows (C++ uses 1000), so a recursive depth-bucketing solution also stays under Python's recursion limit (about 1000 frames). An empty tree returns `[]`.
+
 ## Hints
 <details><summary>Hint 1</summary>Which structure visits nodes in the order "all of depth d before any of depth d + 1"?</details>
 <details><summary>Hint 2</summary>How can you tell where one level ends and the next begins? What is true about the queue's size at the start of each level?</details>

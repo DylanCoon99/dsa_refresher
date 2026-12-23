@@ -29,6 +29,11 @@ marker for "no child" are needed (a preorder listing with null markers is the si
 ## Target
 Time: O(n) · Space: O(n)
 
+## Python
+`def serialize(root: TreeNode | None) -> str` and `def deserialize(data: str) -> TreeNode | None` in `serialize_tree.py` · Run: `./dsa test 10/serialize_tree --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- `serialize` must return a `str`. The chain tests use 700 nodes (C++ uses 1000) so a recursive serializer stays under Python's recursion limit (about 1000 frames).
+
 ## Hints
 <details><summary>Hint 1</summary>If you write a preorder traversal but also write a marker for every missing child, is the tree determined by that single list? Why is a plain preorder (without markers) not enough?</details>
 <details><summary>Hint 2</summary>When reading the list back, how does "take the next token as the root, then rebuild the left subtree, then the right subtree" consume tokens in exactly the order they were written? A stream (such as `std::istringstream`) or a moving index makes this easy.</details>

@@ -21,6 +21,11 @@ non-empty tree are not.
 ## Target
 Time: O(min(n, m)) · Space: O(h) · Where: n and m = the node counts of the two trees, h = height of the shorter tree.
 
+## Python
+`def isSameTree(p: TreeNode | None, q: TreeNode | None) -> bool` in `same_tree.py` · Run: `./dsa test 10/same_tree --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The two chain tests use 700 and 699 nodes (C++ uses 1000 and 999) so recursion stays under Python's limit (about 1000 frames). Return a real `bool`; the tests compare with `is True` / `is False`.
+
 ## Hints
 <details><summary>Hint 1</summary>When are two single positions "equal"? Consider the cases: both empty, exactly one empty, both present.</details>
 <details><summary>Hint 2</summary>If both nodes are present and their values match, what else must be true about their children?</details>

@@ -26,6 +26,12 @@ sentinel bounds of those values themselves need care.
 ## Target
 Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 
+## Python
+`def isValidBST(root: TreeNode | None) -> bool` in `validate_bst.py` · Run: `./dsa test 10/validate_bst --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- Python ints do not overflow, but the tests still include the values -2^31 and 2^31 - 1 (and duplicates of them), so a bound such as `-2**31` used as "no lower bound" gives a wrong answer there. Return a real `bool`; the fixed-case tests compare with `is True` / `is False`.
+- The skewed-tree tests have 700 nodes (C++ uses 1000), so a recursive solution stays under Python's recursion limit (about 1000 frames).
+
 ## Hints
 <details><summary>Hint 1</summary>When you go into a child, what range of values is allowed for the whole subtree there? How does that range shrink as you descend?</details>
 <details><summary>Hint 2</summary>If your bounds are plain `int`s, what value would you use for "no lower bound", and does a tree containing `INT_MIN` break it? Could you use optional bounds, wider integers, or pass pointers to the nodes that set the bounds? Alternatively, what does an inorder traversal of a valid BST look like?</details>

@@ -22,6 +22,11 @@ be negative: if every value is negative, the answer is the largest single node.
 ## Target
 Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 
+## Python
+`def maxPathSum(root: TreeNode) -> int` in `max_path_sum.py` · Run: `./dsa test 10/max_path_sum --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The skewed-tree test has 700 nodes (answer 244650; C++ uses 1000, answer 499500) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+
 ## Hints
 <details><summary>Hint 1</summary>For a node, what is the best sum of a path that starts at that node and only goes down? Should you ever extend it into a child whose best downward sum is negative?</details>
 <details><summary>Hint 2</summary>The best path whose highest node is this one combines the node with up to two downward arms. What does the recursion return to its parent, and what does it only record in a global maximum?</details>

@@ -21,6 +21,11 @@ by shape and values, so modifying the nodes in place or building new ones both p
 ## Target
 Time: O(n) · Space: O(h) · Where: n = number of nodes, h = height of the tree.
 
+## Python
+`def invertTree(root: TreeNode | None) -> TreeNode | None` in `invert_tree.py` · Run: `./dsa test 10/invert_tree --py`
+- `TreeNode` (fields `val`, `left`, `right`) comes from `dsa_helpers`; the stub already imports it. `None` replaces `nullptr`.
+- The deep-chain test has 700 nodes (C++ uses 1000) so a recursive solution stays under Python's recursion limit (about 1000 frames).
+
 ## Hints
 <details><summary>Hint 1</summary>If you could already mirror both children's subtrees, what is left to do at the current node?</details>
 <details><summary>Hint 2</summary>Do the swap before or after the recursive calls: does the order matter for the result?</details>
