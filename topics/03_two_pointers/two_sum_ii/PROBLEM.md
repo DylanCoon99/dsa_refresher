@@ -20,6 +20,11 @@ element is position 1). Exactly one such pair exists. Use only O(1) extra space.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def twoSum(numbers: list[int], target: int) -> list[int]` in `two_sum_ii.py` · Run: `./dsa test 03/two_sum_ii --py`
+- Returns 1-based positions.
+- The Large test is the same size as in C++ (3·10⁵ values); an O(n^2) pair scan is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Start with one pointer at the smallest value and one at the largest. What does their sum tell you?</details>
 <details><summary>Hint 2</summary>If the sum is too big, which pointer is the only one that can help by moving, and why can the element it leaves never be part of the answer?</details>

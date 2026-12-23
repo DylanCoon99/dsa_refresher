@@ -21,6 +21,11 @@ This is the partition step of quicksort, here with the pivot given as a value.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def partitionAround(nums: list[int], pivot: int) -> int` in `partition_pivot.py` · Run: `./dsa test 03/partition_pivot --py`
+- Mutates `nums` in place and returns the count as an `int`; the tests check the list afterwards (prefix `< pivot`, rest `>= pivot`, same multiset).
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Keep a boundary index: everything before it is already known to be less than the pivot. Scan the rest once.</details>
 <details><summary>Hint 2</summary>When the scanning index finds a value below the pivot, where should it go, and what do you do with the value that was there?</details>

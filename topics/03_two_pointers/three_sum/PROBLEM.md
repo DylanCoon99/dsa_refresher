@@ -20,6 +20,12 @@ triplet and the order of the triplets in the result may be anything.
 ## Target
 Time: O(n²) · Space: O(1) extra beyond the output (sorting in place is fine)
 
+## Python
+`def threeSum(nums: list[int]) -> list[list[int]]` in `three_sum.py` · Run: `./dsa test 03/three_sum --py`
+- The tests pass a copy (`threeSum(list(nums))`), so sorting `nums` in place is fine.
+- The Large test uses 3000 random values, as in C++ (16006 distinct triplets for this seed); an O(n^3) triple scan is far too slow.
+- Order of triplets, and of values inside a triplet, is ignored by the tests.
+
 ## Hints
 <details><summary>Hint 1</summary>Sort first. Then fix the first value and ask: which two later values add up to its negation?</details>
 <details><summary>Hint 2</summary>The inner question is Two Sum II. After you record a triple, how do you skip repeated values so the same triple is not reported twice?</details>

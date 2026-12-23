@@ -19,6 +19,11 @@ vector's size need not change. Do not allocate a second array.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def removeDuplicates(nums: list[int]) -> int` in `dedup_sorted.py` · Run: `./dsa test 03/dedup_sorted --py`
+- Mutates `nums` in place; the tests inspect the list afterwards, and only its first `k` entries.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Use two indices that both move left to right: one reads every element, one marks where the next kept value goes.</details>
 <details><summary>Hint 2</summary>Since the input is sorted, how can you tell that the element you are reading is new, using only the last element you kept?</details>

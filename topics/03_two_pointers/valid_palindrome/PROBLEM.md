@@ -19,6 +19,11 @@ A string with no letters or digits at all counts as a palindrome.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def isPalindrome(s: str) -> bool` in `valid_palindrome.py` · Run: `./dsa test 03/valid_palindrome --py`
+- The tests use ASCII input only. `str.isalnum()` and `str.lower()` are fine for it.
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Put one index at each end and compare the characters they point to. You don't have to build a cleaned-up copy.</details>
 <details><summary>Hint 2</summary>If an index points at a punctuation mark or space, which way should it move without comparing anything?</details>

@@ -21,6 +21,10 @@ ones are ignored (they do not block anything).
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def maxArea(height: list[int]) -> int` in `container_most_water.py` · Run: `./dsa test 03/container_most_water --py`
+- The Large test is the same size as in C++ (10^5 walls); an O(n^2) scan of every pair is far too slow.
+
 ## Hints
 <details><summary>Hint 1</summary>Start with the widest container (first and last wall). Each step inward loses width, so what must improve for the area to grow?</details>
 <details><summary>Hint 2</summary>Moving the taller wall inward can never help, because the shorter wall still limits the height while the width shrinks. Which wall should move?</details>
