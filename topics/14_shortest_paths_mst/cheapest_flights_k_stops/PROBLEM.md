@@ -30,6 +30,11 @@ Time: O(k · E) · Space: O(V)
 - §24.1 (3e) / §22.1 (4e), "The Bellman-Ford algorithm": the relaxation rounds. After round i the distances are exact over paths with at most i edges, which is why `k + 1` rounds bound the number of flights (≈15 min).
 - Skip if: you can explain why exactly `k + 1` rounds are enough, and why each round must read the previous round's distances, not the ones just updated.
 
+## Python
+`def findCheapestPrice(n: int, flights: list[list[int]], src: int, dst: int, k: int) -> int` in `cheapest_flights_k_stops.py` · Run: `./dsa test 14/cheapest_flights_k_stops --py`
+- Each flight is a three-element list `[from, to, price]`. There is no Large test.
+- `heapq` is allowed.
+
 ## Hints
 <details><summary>Hint 1</summary>A route with at most k stops has at most k + 1 flights. If you relax every flight once per round, what does the distance array describe after round i?</details>
 <details><summary>Hint 2</summary>Why can a flight relaxed in round i be allowed to extend a path found in the same round? Which array should a round read from, and which should it write to?</details>

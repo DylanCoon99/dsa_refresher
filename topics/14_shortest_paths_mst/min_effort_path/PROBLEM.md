@@ -25,6 +25,12 @@ route is exponential and will time out.
 ## Target
 Time: O(R · C · log(R · C)) · Space: O(R · C) · Where: R = number of rows, C = number of columns.
 
+## Python
+`def minimumEffortPath(heights: list[list[int]]) -> int` in `min_effort_path.py` · Run: `./dsa test 14/min_effort_path --py`
+- `heights` is a list of rows of ints.
+- The Large tests use 100 x 100 grids, as in C++. A recursive DFS goes thousands of frames deep on the serpentine corridor, far past Python's default limit of about 1000, and fails with `RecursionError` (C++ reports a CRASH); use an iterative search. Trying every route is exponential and times out.
+- `heapq` is allowed.
+
 ## Hints
 <details><summary>Hint 1</summary>Minimizing the <em>largest</em> step is a shortest-path problem where a route's cost is a maximum instead of a sum. What goes in the heap, and how do you combine the cost so far with the next step?</details>
 <details><summary>Hint 2</summary>Alternatively: if someone fixes a maximum allowed step E, how can you check in linear time whether the target is reachable? What can you do with that yes/no answer across all values of E?</details>

@@ -29,6 +29,11 @@ approaches such as growing the tree by rescanning every pair at every step (O(n�
 - §23.1 (3e) / §21.1 (4e), "Growing a minimum spanning tree": the cut-property theorem statement (≈10 min). The Kruskal/Prim section (§23.2 / §21.2) is covered under `kruskal`.
 - Skip if: you can state why the lightest edge crossing any cut belongs to some MST.
 
+## Python
+`def minCostConnectPoints(points: list[list[int]]) -> int` in `min_cost_connect_points.py` · Run: `./dsa test 14/min_cost_connect_points --py`
+- Each point is a two-element list `[x, y]`. Python ints do not overflow.
+- The Large test uses 1000 points, as in C++, and the call must finish in 2 s. Dense Prim and Kruskal on all pairs both pass; the O(n³) approach that rescans every pair at each step times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Treat each point as a vertex and every pair as an edge weighted by the distance. What are you asked to compute on this complete graph?</details>
 <details><summary>Hint 2</summary>With n up to 1000 there are about 500,000 edges. Is it cheaper to sort them all and use union-find, or to grow one tree and keep, for every outside point, its cheapest distance to the tree?</details>

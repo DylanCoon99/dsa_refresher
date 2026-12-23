@@ -24,6 +24,11 @@ distance from `k`. If some node can never receive it, return `-1`. If `n = 1`, t
 ## Target
 Time: O((V + E) log V) · Space: O(V + E)
 
+## Python
+`def networkDelayTime(times: list[list[int]], n: int, k: int) -> int` in `network_delay.py` · Run: `./dsa test 14/network_delay --py`
+- Each entry of `times` is a three-element list `[u, v, w]`. Nodes are numbered `1..n`. There is no Large test.
+- `heapq` is allowed.
+
 ## Hints
 <details><summary>Hint 1</summary>When does node v hear the signal? Think of the earliest arrival time at each node as a shortest-path distance from k.</details>
 <details><summary>Hint 2</summary>Once you have all the distances, what do you need to report, and what does an unreached node tell you?</details>

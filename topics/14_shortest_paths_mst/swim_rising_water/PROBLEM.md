@@ -29,6 +29,12 @@ route is exponential and will time out.
 ## Target
 Time: O(n² log n) · Space: O(n²) · Where: the grid is n × n.
 
+## Python
+`def swimInWater(grid: list[list[int]]) -> int` in `swim_rising_water.py` · Run: `./dsa test 14/swim_rising_water --py`
+- `grid` is a list of rows of ints holding a permutation of `0 .. n*n - 1`.
+- The Large test is a 50 x 50 grid, as in C++. Its corridor is 1275 cells long, so a recursive DFS goes past Python's default limit of about 1000 frames and fails with `RecursionError` (C++ reports a CRASH); use an iterative search. Trying every route is exponential and times out.
+- `heapq` is allowed.
+
 ## Hints
 <details><summary>Hint 1</summary>The water level you need for a route is the highest cell on it. Which of the shortest-path variants from this topic minimizes a route's maximum instead of its sum?</details>
 <details><summary>Hint 2</summary>Alternatively: if you raise the level one step at a time and merge each newly flooded cell with its flooded neighbours, when does the start first connect to the end?</details>

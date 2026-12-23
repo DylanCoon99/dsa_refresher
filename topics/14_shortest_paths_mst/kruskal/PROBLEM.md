@@ -42,6 +42,13 @@ The large test (10⁵ vertices, 3·10⁵ edges) rejects an O(V²) approach such 
 - §23.2 (3e) / §21.2 (4e), "The algorithms of Kruskal and Prim": the Kruskal pseudocode and how it uses the disjoint-set operations (≈15 min). The cut-property theorem (§23.1 / §21.1, ≈10 min) is in the topic README.
 - Skip if: you can explain why taking the cheapest edge that joins two different components is safe.
 
+## Python
+`def kruskalMstWeight(n: int, edges: list[tuple[int, int, int]]) -> int` in `kruskal.py` · Run: `./dsa test 14/kruskal --py`
+- Each edge is a `(u, v, w)` tuple. The tests pass a fresh list each call, so sorting `edges` in place is fine.
+- Write your own union-find in `kruskal.py`; do not import the Topic 13 file. The tests cannot check this, so it is up to you.
+- Python ints do not overflow; the cases with weights of ±10^9 and totals of ±4·10^9 stay as value checks.
+- The Large test has 10^5 vertices and 3·10^5 edges, as in C++, and the call must finish in 2 s. Prim with an O(V²) array scan times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Process the edges from lightest to heaviest. When is an edge safe to take, and what structure answers that question quickly?</details>
 <details><summary>Hint 2</summary>How many edges does a spanning tree of n vertices have, and what does it mean if you run out of edges before taking that many?</details>
