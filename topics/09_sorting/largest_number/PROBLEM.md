@@ -22,6 +22,10 @@ it can be far too big for any integer type. If the result would be all zeros, re
 ## Target
 Time: O(n log n · L) where L is the number of digits per value (at most 10) · Space: O(n · L)
 
+## Python
+`def largestNumber(nums: list[int]) -> str` in `largest_number.py` · Run: `./dsa test 09/largest_number --py`
+- `nums` is a list of Python ints; the result is a `str`. The randomized test compares against all permutations of lists of at most 6 numbers.
+
 ## Hints
 <details><summary>Hint 1</summary>Sorting the numbers by value, or by plain string comparison, fails on {3, 30}. For two numbers a and b, which of "ab" and "ba" do you want first?</details>
 <details><summary>Hint 2</summary>Is "put a before b if a+b > b+a (as strings)" a consistent ordering you can hand to a sort as a comparator? Then, what does the output look like if the first piece is "0"?</details>

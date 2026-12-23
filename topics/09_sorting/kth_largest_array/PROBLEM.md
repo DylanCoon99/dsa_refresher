@@ -29,6 +29,11 @@ Time: O(n) expected with quickselect · Space: O(1) extra
 - §9.2 (3e) / §9.2 (4e), "Selection in expected linear time": RANDOMIZED-SELECT (≈15 min).
 - Skip if: you can explain why a random pivot makes the expected work O(n), not O(n log n).
 
+## Python
+`def findKthLargest(nums: list[int], k: int) -> int` in `kth_largest_array.py` · Run: `./dsa test 09/kth_largest_array --py`
+- `k` is 1-indexed; `nums` may be reordered (the tests pass a copy). Using quickselect rather than sorting is honor-system.
+- The Large test uses 1,000,000 equal keys (as in C++); a two-way partition that sends equal keys to one side is too slow and fails it. `INT_MIN`/`INT_MAX` cases use the 32-bit values `-2**31` and `2**31 - 1`.
+
 ## Hints
 <details><summary>Hint 1</summary>The k-th largest is the element at which index of the ascending order? Convert k first, then select.</details>
 <details><summary>Hint 2</summary>If a partition sends every element equal to the pivot to one side, what happens on an all-equal array? How can a third "equal" group fix that?</details>

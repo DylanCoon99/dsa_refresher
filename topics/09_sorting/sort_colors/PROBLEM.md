@@ -23,6 +23,10 @@ they cannot enforce the single pass or the space bound.
 ## Target
 Time: O(n), one pass · Space: O(1)
 
+## Python
+`def sortColors(nums: list[int]) -> None` in `sort_colors.py` · Run: `./dsa test 09/sort_colors --py`
+- Sorts `nums` in place and returns `None`. The tests check only the final list; avoiding `sorted`/`list.sort`, counting, and the single pass are honor-system.
+
 ## Hints
 <details><summary>Hint 1</summary>Keep three regions in the array: a prefix of 0s, a suffix of 2s, and a middle of 1s, with an unclassified stretch between them. Which index do you examine next?</details>
 <details><summary>Hint 2</summary>When you find a 2 and swap it to the back, the element you swapped in has not been looked at yet. Should the scanning index advance? What about when you swap a 0 forward?</details>

@@ -37,6 +37,13 @@ Time: O(n log n) (merge sort and heapsort worst case; quicksort expected) · Spa
 - Heapsort: §6.4 (3e) / §6.4 (4e), "The heapsort algorithm" (≈10 min).
 - Skip each if you can write that algorithm from memory.
 
+## Python
+`def mergeSort(a: list[int]) -> None`, `def quickSort(a: list[int]) -> None` and `def heapSort(a: list[int]) -> None` in `sort_an_array.py` · Run: `./dsa test 09/sort_an_array --py`
+- Each function must sort the given list in place; the tests check the list afterwards, not the return value.
+- Do not use `sorted`, `list.sort` or `heapq` to do the work. The tests cannot detect this; it is on the honor system.
+- The Large tests use 100,000 elements (C++ uses 200,000). A quicksort with a fixed pivot and plain Lomuto partitioning fails the sorted and all-equal inputs: it is quadratic there (too slow), and if it recurses on both sides it also raises `RecursionError`. Pick the pivot randomly or by median of three, handle equal keys, and loop on the larger side so recursion stays shallow.
+- `INT_MIN`/`INT_MAX` cases use the 32-bit values `-2**31` and `2**31 - 1`.
+
 ## Hints
 <details><summary>Hint 1</summary>Merge sort: if two halves are already sorted, how much work does it take to combine them? Do you need a scratch buffer, and can you allocate it once?</details>
 <details><summary>Hint 2</summary>Quicksort: after one partition, where does the pivot end up for good? What happens to the sizes of the two sides when the input is already sorted, or when every element equals the pivot, and what could you do about equal keys (e.g. a three-way split)?</details>
