@@ -19,6 +19,10 @@ Return a string containing **every distinct letter that appears in `words` exact
 ## Target
 Time: O(total characters + A²) for alphabet size A · Space: O(A²)
 
+## Python
+`def alienOrder(words: list[str]) -> str` in `alien_dictionary.py` · Run: `./dsa test 22/alien_dictionary --py`
+- Return the order as a `str`, or `""` when no order works.
+
 ## Hints
 <details><summary>Hint 1</summary>Which pairs of words actually tell you something about letter order, and which position inside such a pair carries the information?</details>
 <details><summary>Hint 2</summary>Once you have "a before b" facts between letters, what standard graph routine turns them into an order, and how does it report a contradiction? Don't forget letters that never appear in a fact.</details>

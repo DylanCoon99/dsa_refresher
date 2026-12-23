@@ -22,6 +22,10 @@ Time: O(V + E) · Space: O(V)
 - §22.3 (3e) / §20.3 (4e), "Depth-first search": read the white / gray / black coloring and why an edge into a gray vertex (a back edge) means a cycle.
 - Skip if: you can explain why reaching a gray vertex proves a cycle, and what a black vertex tells you.
 
+## Python
+`def eventualSafeNodes(graph: list[list[int]]) -> list[int]` in `eventual_safe_states.py` · Run: `./dsa test 22/eventual_safe_states --py`
+- The Large test has 1600 vertices (two parts of 400 two-vertex layers; C++ uses 10⁴), so its longest path is about 400 vertices and a recursive DFS fits under Python's recursion limit. A search that does not remember each vertex's verdict faces 2⁴⁰⁰ paths and never finishes; the runner reports it as TIMEOUT. Running Kahn's algorithm on the reversed graph also works and needs no recursion.
+
 ## Hints
 <details><summary>Hint 1</summary>"Safe" is the opposite of "can reach a cycle". If you already know a vertex's verdict, what does that save when you meet it again from another path?</details>
 <details><summary>Hint 2</summary>Could you grow the safe set from the terminal vertices backwards instead? Which vertices become safe once all their outgoing neighbors are safe?</details>

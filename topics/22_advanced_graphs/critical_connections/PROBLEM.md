@@ -20,6 +20,10 @@ Return all critical cables, each as a two-element vector, in any order and with 
 ## Target
 Time: O(V + E) · Space: O(V + E)
 
+## Python
+`def criticalConnections(n: int, connections: list[list[int]]) -> list[list[int]]` in `critical_connections.py` · Run: `./dsa test 22/critical_connections --py`
+- The Large test uses the same size as C++ (n = 2·10⁴, 6·10⁴ connections). Its connections form a long chain of blocks, so the DFS goes thousands of levels deep. A recursive DFS raises `RecursionError` there (Python's default limit is about 1000, and the tests do not raise it); that is the intended lesson, so use an explicit stack. Removing each connection and re-checking connectivity is far too slow: the Large test never finishes and the runner reports TIMEOUT.
+
 ## Hints
 <details><summary>Hint 1</summary>A cable lying on a cycle is never critical. How could one DFS tell you, for each tree edge, whether some back edge jumps over it?</details>
 <details><summary>Hint 2</summary>Track each vertex's discovery time and the smallest discovery time reachable from its subtree. When is a tree edge from p to c the only way back to p's side?</details>
