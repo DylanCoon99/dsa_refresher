@@ -23,6 +23,10 @@ int climbStairs(int n);
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def climbStairs(n: int) -> int` in `climbing_stairs.py` · Run: `./dsa test 16/climbing_stairs --py`
+- There is no Large test. The tests use n up to 45.
+
 ## Hints
 <details><summary>Hint 1</summary>Think about the very last move. From which two earlier steps could you have come?</details>
 <details><summary>Hint 2</summary>Does the answer for step <code>i</code> need the whole table, or only the previous two values?</details>

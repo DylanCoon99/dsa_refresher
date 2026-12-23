@@ -24,6 +24,10 @@ int rob(const std::vector<int>& nums);
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def rob(nums: list[int]) -> int` in `house_robber.py` · Run: `./dsa test 16/house_robber --py`
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Let <code>best[i]</code> be the most you can take from the first <code>i</code> houses. For house <code>i</code> there are two choices: skip it or take it. What does each one leave you with?</details>
 <details><summary>Hint 2</summary>Which earlier values does <code>best[i]</code> read? Can you keep just those instead of the whole array?</details>

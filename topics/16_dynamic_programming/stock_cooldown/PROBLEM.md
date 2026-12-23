@@ -26,6 +26,10 @@ A "state machine" view helps: name the states you can be in at the end of a day.
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def maxProfit(prices: list[int]) -> int` in `stock_cooldown.py` · Run: `./dsa test 16/stock_cooldown --py`
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>At the end of each day you are in one of three states: holding a share, just sold (in cooldown), or free (not holding and able to buy). Which states can each one come from the day before?</details>
 <details><summary>Hint 2</summary>Write the best profit for each state as a function of the previous day's three values. Which state's value is the answer at the end?</details>

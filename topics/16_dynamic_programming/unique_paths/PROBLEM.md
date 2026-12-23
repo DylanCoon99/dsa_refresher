@@ -24,6 +24,10 @@ int uniquePaths(int m, int n);
 ## Target
 Time: O(m · n) · Space: O(n) (a single rolling row)
 
+## Python
+`def uniquePaths(m: int, n: int) -> int` in `unique_paths.py` · Run: `./dsa test 16/unique_paths --py`
+- There is no Large test. The tests use grids up to 23 × 12, a single row or column of 100, and every grid up to 9 × 9.
+
 ## Hints
 <details><summary>Hint 1</summary>A cell can only be entered from above or from the left. What does that say about the number of paths to it in terms of its two neighbours? What are the paths to a cell in the first row or column?</details>
 <details><summary>Hint 2</summary>If you fill row by row, which values from the previous row do you still need? Could one array be updated in place?</details>

@@ -26,6 +26,10 @@ With one house there is nobody to conflict with. With two houses they are neighb
 ## Target
 Time: O(n) · Space: O(1)
 
+## Python
+`def rob(nums: list[int]) -> int` in `house_robber_ii.py` · Run: `./dsa test 16/house_robber_ii --py`
+- There is no Large test.
+
 ## Hints
 <details><summary>Hint 1</summary>Houses 0 and n-1 can never both be chosen. How many separate straight-line problems cover every allowed choice?</details>
 <details><summary>Hint 2</summary>Can you reuse the line-street solution on two sub-ranges? Watch the case n = 1, where one of the ranges would be empty.</details>

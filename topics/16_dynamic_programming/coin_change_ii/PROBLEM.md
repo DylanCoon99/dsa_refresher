@@ -27,6 +27,11 @@ An amount of `0` has exactly one combination (use no coins). Return `0` if no co
 ## Target
 Time: O(amount · coins.size()) · Space: O(amount)
 
+## Python
+`def change(amount: int, coins: list[int]) -> int` in `coin_change_ii.py` · Run: `./dsa test 16/coin_change_ii --py`
+- Ignore the remarks in this file about 32-bit `int` and `unsigned long long`: Python integers have no fixed size.
+- There is no Large test. The even-coins case (amount 999) is a plain value check.
+
 ## Hints
 <details><summary>Hint 1</summary>If you loop over amounts in the outer loop and coins in the inner loop you count ordered sequences. Which loop must be outer so each combination is counted once?</details>
 <details><summary>Hint 2</summary>Process one denomination at a time and let <code>ways[a]</code> be the number of combinations of the denominations processed so far. Why does going upward over <code>a</code> allow unlimited reuse of the current coin? Keep the table in <code>unsigned long long</code>: its wraparound is defined, and the result is exact whenever the true answer fits. A signed 32-bit table overflows on the way and is reported as a crash by the sanitizer build.</details>

@@ -31,6 +31,11 @@ Time: O(n) · Space: O(1) with two rolling values (O(n) for a table or memo)
 The large test includes a string that makes every branch of the cache-free recursion fail only at the very end,
 so that version takes exponentially long.
 
+## Python
+`def numDecodings(s: str) -> int` in `decode_ways.py` · Run: `./dsa test 16/decode_ways --py`
+- Ignore the remarks in this file about 32-bit `int` and `unsigned long long`: Python integers have no fixed size.
+- The Large test uses 45 ones and 45 ones followed by `"00"`, as in C++; each call must finish in 2 s. Recursion without a cache times out.
+
 ## Hints
 <details><summary>Hint 1</summary>Let <code>ways[i]</code> be the number of ways to decode the first <code>i</code> characters. The last piece is either one digit or two digits. When is each one valid?</details>
 <details><summary>Hint 2</summary>A <code>'0'</code> can only be the second digit of <code>"10"</code> or <code>"20"</code>. What should each of the two transitions contribute when the digits don't form a valid piece?</details>
