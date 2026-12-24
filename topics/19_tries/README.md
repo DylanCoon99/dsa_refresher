@@ -14,11 +14,11 @@ Attempt cold (≤ 40 min each): `word_dictionary`, `word_search_ii`. Both comfor
 - [ ] Pruning a trie during backtracking.
 
 ## Implement
-- [ ] `trie`: a trie supporting insert, search, and `startsWith` (also the "Implement Trie (Prefix Tree)" practice problem) · `./dsa test 19/trie` · ⭐ interview priority
+- [x] `trie`: a trie supporting insert, search, and `startsWith` (also the "Implement Trie (Prefix Tree)" practice problem) · `./dsa test 19/trie` · ⭐ interview priority
 
 ## Practice
 ⭐ = interview priority: do these first if you're short on time.
-- [ ] `trie` · Medium · `./dsa test 19/trie` (Implement Trie (Prefix Tree); the same exercise as above) · ⭐ interview priority
+- [x] `trie` · Medium · `./dsa test 19/trie` (Implement Trie (Prefix Tree); the same exercise as above) · ⭐ interview priority
 - [ ] `word_dictionary` · Medium · `./dsa test 19/word_dictionary`
 - [ ] `word_search_ii` · Hard · `./dsa test 19/word_search_ii` · ⭐ interview priority
 
