@@ -23,7 +23,7 @@ Each one is written twice, memoized (`…Memo`) and tabulated (`…Tab`); the te
 ## Practice
 ⭐ = interview priority: do these first if you're short on time.
 One-dimensional:
-- [ ] `climbing_stairs` · Easy · `./dsa test 16/climbing_stairs`
+- [x] `climbing_stairs` · Easy · `./dsa test 16/climbing_stairs`
 - [ ] `house_robber` · Medium · `./dsa test 16/house_robber`
 - [ ] `house_robber_ii` · Medium · `./dsa test 16/house_robber_ii`
 - [ ] `decode_ways` · Medium · `./dsa test 16/decode_ways`
