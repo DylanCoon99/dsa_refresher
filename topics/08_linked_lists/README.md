@@ -24,7 +24,7 @@ Attempt cold (≤ 40 min each): `reorder_list`, `remove_nth_from_end`. Both comf
 - [x] `linked_list_cycle` · Easy · `./dsa test 08/linked_list_cycle`
 - [ ] `reorder_list` · Medium · `./dsa test 08/reorder_list`
 - [x] `remove_nth_from_end` · Medium · `./dsa test 08/remove_nth_from_end`
-- [ ] `copy_random_list` · Medium · `./dsa test 08/copy_random_list`
+- [x] `copy_random_list` · Medium · `./dsa test 08/copy_random_list`
 - [x] `lru_cache` · Medium · `./dsa test 08/lru_cache` · ⭐ interview priority
 - [x] `merge_k_lists` · Hard · `./dsa test 08/merge_k_lists` · ⭐ interview priority
 
