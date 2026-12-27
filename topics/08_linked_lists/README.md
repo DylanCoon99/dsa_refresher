@@ -14,7 +14,7 @@ Attempt cold (≤ 40 min each): `reorder_list`, `remove_nth_from_end`. Both comf
 - [ ] The LRU cache design, which combines a hash map with a doubly linked list.
 
 ## Implement
-- [ ] `doubly_linked_list`: a doubly linked list with sentinel nodes · `./dsa test 08/doubly_linked_list`
+- [x] `doubly_linked_list`: a doubly linked list with sentinel nodes · `./dsa test 08/doubly_linked_list`
 - [x] `lru_cache`: an LRU cache with O(1) `get` and `put` (also a Practice problem below) · `./dsa test 08/lru_cache` · ⭐ interview priority
 
 ## Practice
