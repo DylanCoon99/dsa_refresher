@@ -45,7 +45,7 @@ The checklists above count a problem as done in either language. These track eac
 ### Python
 - [x] `doubly_linked_list` · `./dsa test 08/doubly_linked_list --py`
 - [ ] `lru_cache` · `./dsa test 08/lru_cache --py`
-- [ ] `reverse_linked_list` · `./dsa test 08/reverse_linked_list --py`
+- [x] `reverse_linked_list` · `./dsa test 08/reverse_linked_list --py`
 - [ ] `merge_two_lists` · `./dsa test 08/merge_two_lists --py`
 - [ ] `linked_list_cycle` · `./dsa test 08/linked_list_cycle --py`
 - [x] `reorder_list` · `./dsa test 08/reorder_list --py`
