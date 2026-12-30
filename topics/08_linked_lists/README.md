@@ -47,7 +47,7 @@ The checklists above count a problem as done in either language. These track eac
 - [ ] `lru_cache` · `./dsa test 08/lru_cache --py`
 - [x] `reverse_linked_list` · `./dsa test 08/reverse_linked_list --py`
 - [x] `merge_two_lists` · `./dsa test 08/merge_two_lists --py`
-- [ ] `linked_list_cycle` · `./dsa test 08/linked_list_cycle --py`
+- [x] `linked_list_cycle` · `./dsa test 08/linked_list_cycle --py`
 - [x] `reorder_list` · `./dsa test 08/reorder_list --py`
 - [x] `remove_nth_from_end` · `./dsa test 08/remove_nth_from_end --py`
 - [x] `copy_random_list` · `./dsa test 08/copy_random_list --py`
