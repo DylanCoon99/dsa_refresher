@@ -51,7 +51,7 @@ The checklists above count a problem as done in either language. These track eac
 - [x] `reorder_list` · `./dsa test 08/reorder_list --py`
 - [x] `remove_nth_from_end` · `./dsa test 08/remove_nth_from_end --py`
 - [x] `copy_random_list` · `./dsa test 08/copy_random_list --py`
-- [ ] `merge_k_lists` · `./dsa test 08/merge_k_lists --py`
+- [x] `merge_k_lists` · `./dsa test 08/merge_k_lists --py`
 
 ## CLRS quick reference (≈35 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |

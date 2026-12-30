@@ -24,6 +24,29 @@ Attempt cold (≤ 40 min each): `group_anagrams`, `product_except_self`. Both co
 - [x] `product_except_self` · Medium · `./dsa test 02/product_except_self`
 - [x] `longest_consecutive` · Medium · `./dsa test 02/longest_consecutive`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [x] `hash_map` · `./dsa test 02/hash_map`
+- [x] `contains_duplicate` · `./dsa test 02/contains_duplicate`
+- [x] `valid_anagram` · `./dsa test 02/valid_anagram`
+- [x] `two_sum` · `./dsa test 02/two_sum`
+- [x] `group_anagrams` · `./dsa test 02/group_anagrams`
+- [x] `top_k_frequent` · `./dsa test 02/top_k_frequent`
+- [x] `product_except_self` · `./dsa test 02/product_except_self`
+- [x] `longest_consecutive` · `./dsa test 02/longest_consecutive`
+
+### Python
+- [ ] `hash_map` · `./dsa test 02/hash_map --py`
+- [ ] `contains_duplicate` · `./dsa test 02/contains_duplicate --py`
+- [ ] `valid_anagram` · `./dsa test 02/valid_anagram --py`
+- [ ] `two_sum` · `./dsa test 02/two_sum --py`
+- [ ] `group_anagrams` · `./dsa test 02/group_anagrams --py`
+- [ ] `top_k_frequent` · `./dsa test 02/top_k_frequent --py`
+- [ ] `product_except_self` · `./dsa test 02/product_except_self --py`
+- [ ] `longest_consecutive` · `./dsa test 02/longest_consecutive --py`
+
 ## CLRS quick reference (≈50 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

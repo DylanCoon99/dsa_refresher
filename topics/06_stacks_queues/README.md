@@ -25,6 +25,27 @@ Attempt cold (≤ 40 min each): `daily_temperatures`, `eval_rpn`. Both comfortab
 - [ ] `car_fleet` · Medium · `./dsa test 06/car_fleet`
 - [ ] `largest_rectangle_histogram` · Hard · `./dsa test 06/largest_rectangle_histogram` · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `queue_two_stacks` · `./dsa test 06/queue_two_stacks`
+- [x] `min_stack` · `./dsa test 06/min_stack`
+- [x] `valid_parentheses` · `./dsa test 06/valid_parentheses`
+- [x] `eval_rpn` · `./dsa test 06/eval_rpn`
+- [x] `daily_temperatures` · `./dsa test 06/daily_temperatures`
+- [ ] `car_fleet` · `./dsa test 06/car_fleet`
+- [ ] `largest_rectangle_histogram` · `./dsa test 06/largest_rectangle_histogram`
+
+### Python
+- [ ] `queue_two_stacks` · `./dsa test 06/queue_two_stacks --py`
+- [ ] `min_stack` · `./dsa test 06/min_stack --py`
+- [ ] `valid_parentheses` · `./dsa test 06/valid_parentheses --py`
+- [ ] `eval_rpn` · `./dsa test 06/eval_rpn --py`
+- [ ] `daily_temperatures` · `./dsa test 06/daily_temperatures --py`
+- [ ] `car_fleet` · `./dsa test 06/car_fleet --py`
+- [ ] `largest_rectangle_histogram` · `./dsa test 06/largest_rectangle_histogram --py`
+
 ## CLRS quick reference (≈25 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

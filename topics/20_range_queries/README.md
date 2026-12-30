@@ -22,6 +22,23 @@ Attempt cold (≤ 40 min each): `range_sum_mutable`, `my_calendar_i`. Both comfo
 - [ ] `count_smaller_after_self` · Hard · `./dsa test 20/count_smaller_after_self`
 - [ ] `my_calendar_i` · Medium · `./dsa test 20/my_calendar_i` · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `fenwick_tree` · `./dsa test 20/fenwick_tree`
+- [ ] `segment_tree` · `./dsa test 20/segment_tree`
+- [ ] `range_sum_mutable` · `./dsa test 20/range_sum_mutable`
+- [ ] `count_smaller_after_self` · `./dsa test 20/count_smaller_after_self`
+- [ ] `my_calendar_i` · `./dsa test 20/my_calendar_i`
+
+### Python
+- [ ] `fenwick_tree` · `./dsa test 20/fenwick_tree --py`
+- [ ] `segment_tree` · `./dsa test 20/segment_tree --py`
+- [ ] `range_sum_mutable` · `./dsa test 20/range_sum_mutable --py`
+- [ ] `count_smaller_after_self` · `./dsa test 20/count_smaller_after_self --py`
+- [ ] `my_calendar_i` · `./dsa test 20/my_calendar_i --py`
+
 ## CLRS quick reference (≈40 min, all optional)
 Fenwick trees and segment trees are not in CLRS; the rows below cover the related augmented-tree ideas.
 

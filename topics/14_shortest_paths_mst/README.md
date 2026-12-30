@@ -24,6 +24,27 @@ Attempt cold (≤ 40 min each): `network_delay`, `cheapest_flights_k_stops`. Bot
 - [ ] `min_cost_connect_points` · Medium · `./dsa test 14/min_cost_connect_points`
 - [ ] `swim_rising_water` · Hard · `./dsa test 14/swim_rising_water`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `dijkstra` · `./dsa test 14/dijkstra`
+- [ ] `kruskal` · `./dsa test 14/kruskal`
+- [ ] `network_delay` · `./dsa test 14/network_delay`
+- [ ] `min_effort_path` · `./dsa test 14/min_effort_path`
+- [ ] `cheapest_flights_k_stops` · `./dsa test 14/cheapest_flights_k_stops`
+- [ ] `min_cost_connect_points` · `./dsa test 14/min_cost_connect_points`
+- [ ] `swim_rising_water` · `./dsa test 14/swim_rising_water`
+
+### Python
+- [ ] `dijkstra` · `./dsa test 14/dijkstra --py`
+- [ ] `kruskal` · `./dsa test 14/kruskal --py`
+- [ ] `network_delay` · `./dsa test 14/network_delay --py`
+- [ ] `min_effort_path` · `./dsa test 14/min_effort_path --py`
+- [ ] `cheapest_flights_k_stops` · `./dsa test 14/cheapest_flights_k_stops --py`
+- [ ] `min_cost_connect_points` · `./dsa test 14/min_cost_connect_points --py`
+- [ ] `swim_rising_water` · `./dsa test 14/swim_rising_water --py`
+
 ## CLRS quick reference (≈75 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

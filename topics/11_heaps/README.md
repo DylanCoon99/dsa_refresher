@@ -25,6 +25,25 @@ Attempt cold (≤ 40 min each): `k_closest_points`, `median_finder`. Both comfor
 - [ ] `task_scheduler` · Medium · `./dsa test 11/task_scheduler`
 - [ ] `median_finder` · Hard · `./dsa test 11/median_finder` · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `min_heap` · `./dsa test 11/min_heap`
+- [ ] `kth_largest_stream` · `./dsa test 11/kth_largest_stream`
+- [ ] `last_stone_weight` · `./dsa test 11/last_stone_weight`
+- [ ] `k_closest_points` · `./dsa test 11/k_closest_points`
+- [ ] `task_scheduler` · `./dsa test 11/task_scheduler`
+- [ ] `median_finder` · `./dsa test 11/median_finder`
+
+### Python
+- [ ] `min_heap` · `./dsa test 11/min_heap --py`
+- [ ] `kth_largest_stream` · `./dsa test 11/kth_largest_stream --py`
+- [ ] `last_stone_weight` · `./dsa test 11/last_stone_weight --py`
+- [ ] `k_closest_points` · `./dsa test 11/k_closest_points --py`
+- [ ] `task_scheduler` · `./dsa test 11/task_scheduler --py`
+- [ ] `median_finder` · `./dsa test 11/median_finder --py`
+
 ## CLRS quick reference (≈30 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

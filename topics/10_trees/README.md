@@ -33,6 +33,41 @@ Attempt cold (≤ 40 min each): `validate_bst`, `build_tree_pre_in`. Both comfor
 - [ ] `max_path_sum` · Hard · `./dsa test 10/max_path_sum`
 - [ ] `serialize_tree` · Hard · `./dsa test 10/serialize_tree`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `tree_traversals` · `./dsa test 10/tree_traversals`
+- [ ] `bst` · `./dsa test 10/bst`
+- [x] `invert_tree` · `./dsa test 10/invert_tree`
+- [x] `max_depth` · `./dsa test 10/max_depth`
+- [x] `diameter` · `./dsa test 10/diameter`
+- [x] `same_tree` · `./dsa test 10/same_tree`
+- [ ] `subtree` · `./dsa test 10/subtree`
+- [ ] `lca_bst` · `./dsa test 10/lca_bst`
+- [x] `level_order` · `./dsa test 10/level_order`
+- [ ] `validate_bst` · `./dsa test 10/validate_bst`
+- [ ] `kth_smallest_bst` · `./dsa test 10/kth_smallest_bst`
+- [ ] `build_tree_pre_in` · `./dsa test 10/build_tree_pre_in`
+- [ ] `max_path_sum` · `./dsa test 10/max_path_sum`
+- [ ] `serialize_tree` · `./dsa test 10/serialize_tree`
+
+### Python
+- [ ] `tree_traversals` · `./dsa test 10/tree_traversals --py`
+- [ ] `bst` · `./dsa test 10/bst --py`
+- [ ] `invert_tree` · `./dsa test 10/invert_tree --py`
+- [ ] `max_depth` · `./dsa test 10/max_depth --py`
+- [ ] `diameter` · `./dsa test 10/diameter --py`
+- [ ] `same_tree` · `./dsa test 10/same_tree --py`
+- [ ] `subtree` · `./dsa test 10/subtree --py`
+- [ ] `lca_bst` · `./dsa test 10/lca_bst --py`
+- [ ] `level_order` · `./dsa test 10/level_order --py`
+- [ ] `validate_bst` · `./dsa test 10/validate_bst --py`
+- [ ] `kth_smallest_bst` · `./dsa test 10/kth_smallest_bst --py`
+- [ ] `build_tree_pre_in` · `./dsa test 10/build_tree_pre_in --py`
+- [ ] `max_path_sum` · `./dsa test 10/max_path_sum --py`
+- [ ] `serialize_tree` · `./dsa test 10/serialize_tree --py`
+
 ## CLRS quick reference (≈65 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

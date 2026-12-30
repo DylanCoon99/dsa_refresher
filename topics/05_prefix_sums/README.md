@@ -21,6 +21,25 @@ Attempt cold (≤ 40 min each): `subarray_sum_k`, `range_sum_query_2d`. Both com
 - [ ] `continuous_subarray_sum` · Medium · `./dsa test 05/continuous_subarray_sum` · ⭐ interview priority
 - [ ] `corporate_flight_bookings` · Medium · `./dsa test 05/corporate_flight_bookings`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `prefix_sum_2d` · `./dsa test 05/prefix_sum_2d`
+- [ ] `range_sum_query` · `./dsa test 05/range_sum_query`
+- [ ] `range_sum_query_2d` · `./dsa test 05/range_sum_query_2d`
+- [x] `subarray_sum_k` · `./dsa test 05/subarray_sum_k`
+- [ ] `continuous_subarray_sum` · `./dsa test 05/continuous_subarray_sum`
+- [ ] `corporate_flight_bookings` · `./dsa test 05/corporate_flight_bookings`
+
+### Python
+- [ ] `prefix_sum_2d` · `./dsa test 05/prefix_sum_2d --py`
+- [ ] `range_sum_query` · `./dsa test 05/range_sum_query --py`
+- [ ] `range_sum_query_2d` · `./dsa test 05/range_sum_query_2d --py`
+- [ ] `subarray_sum_k` · `./dsa test 05/subarray_sum_k --py`
+- [ ] `continuous_subarray_sum` · `./dsa test 05/continuous_subarray_sum --py`
+- [ ] `corporate_flight_bookings` · `./dsa test 05/corporate_flight_bookings --py`
+
 ## CLRS quick reference
 Not directly covered by CLRS.
 

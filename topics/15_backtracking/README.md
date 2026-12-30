@@ -26,6 +26,31 @@ Attempt cold (≤ 40 min each): `combination_sum_ii`, `word_search`. Both comfor
 - [ ] `palindrome_partitioning` · Medium · `./dsa test 15/palindrome_partitioning`
 - [ ] `n_queens` · Hard · `./dsa test 15/n_queens`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `backtracking_templates` · `./dsa test 15/backtracking_templates`
+- [ ] `subsets` · `./dsa test 15/subsets`
+- [ ] `subsets_ii` · `./dsa test 15/subsets_ii`
+- [ ] `permutations` · `./dsa test 15/permutations`
+- [ ] `combination_sum` · `./dsa test 15/combination_sum`
+- [ ] `combination_sum_ii` · `./dsa test 15/combination_sum_ii`
+- [ ] `word_search` · `./dsa test 15/word_search`
+- [ ] `palindrome_partitioning` · `./dsa test 15/palindrome_partitioning`
+- [ ] `n_queens` · `./dsa test 15/n_queens`
+
+### Python
+- [ ] `backtracking_templates` · `./dsa test 15/backtracking_templates --py`
+- [ ] `subsets` · `./dsa test 15/subsets --py`
+- [ ] `subsets_ii` · `./dsa test 15/subsets_ii --py`
+- [ ] `permutations` · `./dsa test 15/permutations --py`
+- [ ] `combination_sum` · `./dsa test 15/combination_sum --py`
+- [ ] `combination_sum_ii` · `./dsa test 15/combination_sum_ii --py`
+- [ ] `word_search` · `./dsa test 15/word_search --py`
+- [ ] `palindrome_partitioning` · `./dsa test 15/palindrome_partitioning --py`
+- [ ] `n_queens` · `./dsa test 15/n_queens --py`
+
 ## CLRS quick reference
 Backtracking is not directly covered by CLRS, so there is no reading list for this topic.
 

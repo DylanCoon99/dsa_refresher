@@ -22,6 +22,27 @@ Attempt cold (≤ 40 min each): `longest_substring_no_repeat`, `char_replacement
 - [ ] `min_window_substring` · Hard · `./dsa test 04/min_window_substring` · ⭐ interview priority
 - [ ] `sliding_window_max` · Hard · `./dsa test 04/sliding_window_max`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `window_template` · `./dsa test 04/window_template`
+- [x] `best_time_stock` · `./dsa test 04/best_time_stock`
+- [x] `longest_substring_no_repeat` · `./dsa test 04/longest_substring_no_repeat`
+- [x] `char_replacement` · `./dsa test 04/char_replacement`
+- [ ] `permutation_in_string` · `./dsa test 04/permutation_in_string`
+- [ ] `min_window_substring` · `./dsa test 04/min_window_substring`
+- [ ] `sliding_window_max` · `./dsa test 04/sliding_window_max`
+
+### Python
+- [ ] `window_template` · `./dsa test 04/window_template --py`
+- [ ] `best_time_stock` · `./dsa test 04/best_time_stock --py`
+- [ ] `longest_substring_no_repeat` · `./dsa test 04/longest_substring_no_repeat --py`
+- [ ] `char_replacement` · `./dsa test 04/char_replacement --py`
+- [ ] `permutation_in_string` · `./dsa test 04/permutation_in_string --py`
+- [ ] `min_window_substring` · `./dsa test 04/min_window_substring --py`
+- [ ] `sliding_window_max` · `./dsa test 04/sliding_window_max --py`
+
 ## CLRS quick reference
 Not directly covered by CLRS.
 

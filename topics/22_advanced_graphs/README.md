@@ -23,6 +23,23 @@ Attempt cold (≤ 40 min each): `eventual_safe_states`, `reconstruct_itinerary`.
 - [ ] `reconstruct_itinerary` · Hard · `./dsa test 22/reconstruct_itinerary`
 - [ ] `alien_dictionary` · Hard · `./dsa test 22/alien_dictionary` (a premium problem, written here in original words) · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `tarjan_bridges_ap` · `./dsa test 22/tarjan_bridges_ap`
+- [ ] `critical_connections` · `./dsa test 22/critical_connections`
+- [ ] `eventual_safe_states` · `./dsa test 22/eventual_safe_states`
+- [ ] `reconstruct_itinerary` · `./dsa test 22/reconstruct_itinerary`
+- [ ] `alien_dictionary` · `./dsa test 22/alien_dictionary`
+
+### Python
+- [ ] `tarjan_bridges_ap` · `./dsa test 22/tarjan_bridges_ap --py`
+- [ ] `critical_connections` · `./dsa test 22/critical_connections --py`
+- [ ] `eventual_safe_states` · `./dsa test 22/eventual_safe_states --py`
+- [ ] `reconstruct_itinerary` · `./dsa test 22/reconstruct_itinerary --py`
+- [ ] `alien_dictionary` · `./dsa test 22/alien_dictionary --py`
+
 ## CLRS quick reference (≈90 min, all optional)
 A* is not in CLRS. Strongly connected components, max flow and matching have no exercises here; they are review reading only.
 

@@ -26,6 +26,29 @@ Attempt cold (≤ 40 min each): `koko_bananas`, `search_rotated`. Both comfortab
 - [ ] `time_map` · Medium · `./dsa test 07/time_map`
 - [ ] `median_two_sorted` · Hard · `./dsa test 07/median_two_sorted`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `bounds` · `./dsa test 07/bounds`
+- [x] `binary_search` · `./dsa test 07/binary_search`
+- [ ] `search_2d_matrix` · `./dsa test 07/search_2d_matrix`
+- [ ] `koko_bananas` · `./dsa test 07/koko_bananas`
+- [ ] `find_min_rotated` · `./dsa test 07/find_min_rotated`
+- [ ] `search_rotated` · `./dsa test 07/search_rotated`
+- [ ] `time_map` · `./dsa test 07/time_map`
+- [ ] `median_two_sorted` · `./dsa test 07/median_two_sorted`
+
+### Python
+- [ ] `bounds` · `./dsa test 07/bounds --py`
+- [ ] `binary_search` · `./dsa test 07/binary_search --py`
+- [ ] `search_2d_matrix` · `./dsa test 07/search_2d_matrix --py`
+- [ ] `koko_bananas` · `./dsa test 07/koko_bananas --py`
+- [ ] `find_min_rotated` · `./dsa test 07/find_min_rotated --py`
+- [ ] `search_rotated` · `./dsa test 07/search_rotated --py`
+- [ ] `time_map` · `./dsa test 07/time_map --py`
+- [ ] `median_two_sorted` · `./dsa test 07/median_two_sorted --py`
+
 ## CLRS quick reference (≈15 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

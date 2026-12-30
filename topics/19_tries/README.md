@@ -22,6 +22,19 @@ Attempt cold (≤ 40 min each): `word_dictionary`, `word_search_ii`. Both comfor
 - [ ] `word_dictionary` · Medium · `./dsa test 19/word_dictionary`
 - [ ] `word_search_ii` · Hard · `./dsa test 19/word_search_ii` · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `trie` · `./dsa test 19/trie`
+- [ ] `word_dictionary` · `./dsa test 19/word_dictionary`
+- [ ] `word_search_ii` · `./dsa test 19/word_search_ii`
+
+### Python
+- [x] `trie` · `./dsa test 19/trie --py`
+- [ ] `word_dictionary` · `./dsa test 19/word_dictionary --py`
+- [ ] `word_search_ii` · `./dsa test 19/word_search_ii --py`
+
 ## CLRS quick reference (≈5 min, all optional)
 CLRS covers tries only through one end-of-chapter problem; prefer external references and the hints in each PROBLEM.md.
 

@@ -32,6 +32,35 @@ Attempt cold (≤ 40 min each): `rotting_oranges`, `course_schedule_ii`. Both co
 - [ ] `is_bipartite` · Medium · `./dsa test 12/is_bipartite`
 - [ ] `word_ladder` · Hard · `./dsa test 12/word_ladder`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `graph_traversal` · `./dsa test 12/graph_traversal`
+- [ ] `kahn_topo` · `./dsa test 12/kahn_topo`
+- [ ] `num_islands` · `./dsa test 12/num_islands`
+- [ ] `max_area_island` · `./dsa test 12/max_area_island`
+- [ ] `clone_graph` · `./dsa test 12/clone_graph`
+- [ ] `rotting_oranges` · `./dsa test 12/rotting_oranges`
+- [ ] `pacific_atlantic` · `./dsa test 12/pacific_atlantic`
+- [ ] `course_schedule` · `./dsa test 12/course_schedule`
+- [ ] `course_schedule_ii` · `./dsa test 12/course_schedule_ii`
+- [ ] `is_bipartite` · `./dsa test 12/is_bipartite`
+- [ ] `word_ladder` · `./dsa test 12/word_ladder`
+
+### Python
+- [ ] `graph_traversal` · `./dsa test 12/graph_traversal --py`
+- [ ] `kahn_topo` · `./dsa test 12/kahn_topo --py`
+- [ ] `num_islands` · `./dsa test 12/num_islands --py`
+- [ ] `max_area_island` · `./dsa test 12/max_area_island --py`
+- [ ] `clone_graph` · `./dsa test 12/clone_graph --py`
+- [ ] `rotting_oranges` · `./dsa test 12/rotting_oranges --py`
+- [ ] `pacific_atlantic` · `./dsa test 12/pacific_atlantic --py`
+- [ ] `course_schedule` · `./dsa test 12/course_schedule --py`
+- [ ] `course_schedule_ii` · `./dsa test 12/course_schedule_ii --py`
+- [ ] `is_bipartite` · `./dsa test 12/is_bipartite --py`
+- [ ] `word_ladder` · `./dsa test 12/word_ladder --py`
+
 ## CLRS quick reference (≈45 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

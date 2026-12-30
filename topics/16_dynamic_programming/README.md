@@ -47,6 +47,49 @@ Other patterns:
 - [ ] `longest_palindromic_subseq` · Medium · `./dsa test 16/longest_palindromic_subseq`
 - [ ] `burst_balloons` · Hard · `./dsa test 16/burst_balloons`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `coin_change` · `./dsa test 16/coin_change`
+- [ ] `lcs` · `./dsa test 16/lcs`
+- [ ] `knapsack_01` · `./dsa test 16/knapsack_01`
+- [ ] `climbing_stairs` · `./dsa test 16/climbing_stairs`
+- [ ] `house_robber` · `./dsa test 16/house_robber`
+- [ ] `house_robber_ii` · `./dsa test 16/house_robber_ii`
+- [ ] `decode_ways` · `./dsa test 16/decode_ways`
+- [ ] `word_break` · `./dsa test 16/word_break`
+- [ ] `lis` · `./dsa test 16/lis`
+- [ ] `unique_paths` · `./dsa test 16/unique_paths`
+- [ ] `partition_equal_subset` · `./dsa test 16/partition_equal_subset`
+- [ ] `target_sum` · `./dsa test 16/target_sum`
+- [ ] `coin_change_ii` · `./dsa test 16/coin_change_ii`
+- [ ] `edit_distance` · `./dsa test 16/edit_distance`
+- [ ] `distinct_subsequences` · `./dsa test 16/distinct_subsequences`
+- [ ] `stock_cooldown` · `./dsa test 16/stock_cooldown`
+- [ ] `longest_palindromic_subseq` · `./dsa test 16/longest_palindromic_subseq`
+- [ ] `burst_balloons` · `./dsa test 16/burst_balloons`
+
+### Python
+- [ ] `coin_change` · `./dsa test 16/coin_change --py`
+- [ ] `lcs` · `./dsa test 16/lcs --py`
+- [ ] `knapsack_01` · `./dsa test 16/knapsack_01 --py`
+- [x] `climbing_stairs` · `./dsa test 16/climbing_stairs --py`
+- [ ] `house_robber` · `./dsa test 16/house_robber --py`
+- [ ] `house_robber_ii` · `./dsa test 16/house_robber_ii --py`
+- [ ] `decode_ways` · `./dsa test 16/decode_ways --py`
+- [ ] `word_break` · `./dsa test 16/word_break --py`
+- [ ] `lis` · `./dsa test 16/lis --py`
+- [ ] `unique_paths` · `./dsa test 16/unique_paths --py`
+- [ ] `partition_equal_subset` · `./dsa test 16/partition_equal_subset --py`
+- [ ] `target_sum` · `./dsa test 16/target_sum --py`
+- [ ] `coin_change_ii` · `./dsa test 16/coin_change_ii --py`
+- [ ] `edit_distance` · `./dsa test 16/edit_distance --py`
+- [ ] `distinct_subsequences` · `./dsa test 16/distinct_subsequences --py`
+- [ ] `stock_cooldown` · `./dsa test 16/stock_cooldown --py`
+- [ ] `longest_palindromic_subseq` · `./dsa test 16/longest_palindromic_subseq --py`
+- [ ] `burst_balloons` · `./dsa test 16/burst_balloons --py`
+
 ## CLRS quick reference (≈85 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

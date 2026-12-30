@@ -33,6 +33,33 @@ Attempt cold (≤ 40 min each): `counting_bits`, `sum_two_integers`. Both comfor
 - [ ] `pow_x_n` · Medium · `./dsa test 18/pow_x_n`
 - [ ] `count_primes` · Medium · `./dsa test 18/count_primes`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `fast_pow` · `./dsa test 18/fast_pow`
+- [ ] `sieve` · `./dsa test 18/sieve`
+- [ ] `single_number` · `./dsa test 18/single_number`
+- [ ] `hamming_weight` · `./dsa test 18/hamming_weight`
+- [ ] `counting_bits` · `./dsa test 18/counting_bits`
+- [ ] `missing_number` · `./dsa test 18/missing_number`
+- [ ] `reverse_bits` · `./dsa test 18/reverse_bits`
+- [ ] `sum_two_integers` · `./dsa test 18/sum_two_integers`
+- [ ] `pow_x_n` · `./dsa test 18/pow_x_n`
+- [ ] `count_primes` · `./dsa test 18/count_primes`
+
+### Python
+- [ ] `fast_pow` · `./dsa test 18/fast_pow --py`
+- [ ] `sieve` · `./dsa test 18/sieve --py`
+- [ ] `single_number` · `./dsa test 18/single_number --py`
+- [ ] `hamming_weight` · `./dsa test 18/hamming_weight --py`
+- [ ] `counting_bits` · `./dsa test 18/counting_bits --py`
+- [ ] `missing_number` · `./dsa test 18/missing_number --py`
+- [ ] `reverse_bits` · `./dsa test 18/reverse_bits --py`
+- [ ] `sum_two_integers` · `./dsa test 18/sum_two_integers --py`
+- [ ] `pow_x_n` · `./dsa test 18/pow_x_n --py`
+- [ ] `count_primes` · `./dsa test 18/count_primes --py`
+
 ## CLRS quick reference (≈20 min, all optional)
 Bit tricks and the sieve are not covered by CLRS; use the hints in each PROBLEM.md.
 

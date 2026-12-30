@@ -25,6 +25,27 @@ Attempt cold (≤ 40 min each): `longest_palindromic_substring`, `strstr_kmp`. B
 - [ ] `palindromic_substrings` · Medium · `./dsa test 21/palindromic_substrings` · ⭐ interview priority
 - [ ] `longest_duplicate_substring` · Hard · `./dsa test 21/longest_duplicate_substring`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `kmp` · `./dsa test 21/kmp`
+- [ ] `rolling_hash` · `./dsa test 21/rolling_hash`
+- [ ] `strstr_kmp` · `./dsa test 21/strstr_kmp`
+- [ ] `repeated_string_match` · `./dsa test 21/repeated_string_match`
+- [ ] `longest_palindromic_substring` · `./dsa test 21/longest_palindromic_substring`
+- [ ] `palindromic_substrings` · `./dsa test 21/palindromic_substrings`
+- [ ] `longest_duplicate_substring` · `./dsa test 21/longest_duplicate_substring`
+
+### Python
+- [ ] `kmp` · `./dsa test 21/kmp --py`
+- [ ] `rolling_hash` · `./dsa test 21/rolling_hash --py`
+- [ ] `strstr_kmp` · `./dsa test 21/strstr_kmp --py`
+- [ ] `repeated_string_match` · `./dsa test 21/repeated_string_match --py`
+- [ ] `longest_palindromic_substring` · `./dsa test 21/longest_palindromic_substring --py`
+- [ ] `palindromic_substrings` · `./dsa test 21/palindromic_substrings --py`
+- [ ] `longest_duplicate_substring` · `./dsa test 21/longest_duplicate_substring --py`
+
 ## CLRS quick reference (≈40 min, all optional)
 The Z-algorithm and Manacher's algorithm are not in CLRS.
 

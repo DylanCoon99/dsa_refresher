@@ -31,6 +31,35 @@ Attempt cold (≤ 40 min each): `non_overlapping_intervals`, `gas_station`. Both
 - [ ] `meeting_rooms_ii` · Medium · `./dsa test 17/meeting_rooms_ii` (a premium problem on LeetCode; `car_pooling` is the free alternative) · ⭐ interview priority
 - [ ] `car_pooling` · Medium · `./dsa test 17/car_pooling`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `merge_intervals` · `./dsa test 17/merge_intervals`
+- [ ] `max_overlap` · `./dsa test 17/max_overlap`
+- [ ] `jump_game` · `./dsa test 17/jump_game`
+- [ ] `jump_game_ii` · `./dsa test 17/jump_game_ii`
+- [ ] `gas_station` · `./dsa test 17/gas_station`
+- [ ] `partition_labels` · `./dsa test 17/partition_labels`
+- [ ] `insert_interval` · `./dsa test 17/insert_interval`
+- [ ] `non_overlapping_intervals` · `./dsa test 17/non_overlapping_intervals`
+- [ ] `min_arrows` · `./dsa test 17/min_arrows`
+- [ ] `meeting_rooms_ii` · `./dsa test 17/meeting_rooms_ii`
+- [ ] `car_pooling` · `./dsa test 17/car_pooling`
+
+### Python
+- [ ] `merge_intervals` · `./dsa test 17/merge_intervals --py`
+- [ ] `max_overlap` · `./dsa test 17/max_overlap --py`
+- [ ] `jump_game` · `./dsa test 17/jump_game --py`
+- [ ] `jump_game_ii` · `./dsa test 17/jump_game_ii --py`
+- [ ] `gas_station` · `./dsa test 17/gas_station --py`
+- [ ] `partition_labels` · `./dsa test 17/partition_labels --py`
+- [ ] `insert_interval` · `./dsa test 17/insert_interval --py`
+- [ ] `non_overlapping_intervals` · `./dsa test 17/non_overlapping_intervals --py`
+- [ ] `min_arrows` · `./dsa test 17/min_arrows --py`
+- [ ] `meeting_rooms_ii` · `./dsa test 17/meeting_rooms_ii --py`
+- [ ] `car_pooling` · `./dsa test 17/car_pooling --py`
+
 ## CLRS quick reference (≈50 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

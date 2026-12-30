@@ -22,6 +22,23 @@ Attempt cold (≤ 40 min each): `redundant_connection`, `accounts_merge`. Both c
 - [ ] `accounts_merge` · Medium · `./dsa test 13/accounts_merge` · ⭐ interview priority
 - [ ] `number_of_provinces` · Medium · `./dsa test 13/number_of_provinces`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `union_find` · `./dsa test 13/union_find`
+- [ ] `count_components` · `./dsa test 13/count_components`
+- [ ] `redundant_connection` · `./dsa test 13/redundant_connection`
+- [ ] `accounts_merge` · `./dsa test 13/accounts_merge`
+- [ ] `number_of_provinces` · `./dsa test 13/number_of_provinces`
+
+### Python
+- [ ] `union_find` · `./dsa test 13/union_find --py`
+- [ ] `count_components` · `./dsa test 13/count_components --py`
+- [ ] `redundant_connection` · `./dsa test 13/redundant_connection --py`
+- [ ] `accounts_merge` · `./dsa test 13/accounts_merge --py`
+- [ ] `number_of_provinces` · `./dsa test 13/number_of_provinces --py`
+
 ## CLRS quick reference (≈25 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|

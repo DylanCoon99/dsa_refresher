@@ -22,6 +22,27 @@ Attempt cold (≤ 40 min each): `three_sum`, `container_most_water`. Both comfor
 - [x] `container_most_water` · Medium · `./dsa test 03/container_most_water` · ⭐ interview priority
 - [x] `trapping_rain_water` · Hard · `./dsa test 03/trapping_rain_water` · ⭐ interview priority
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [x] `dedup_sorted` · `./dsa test 03/dedup_sorted`
+- [x] `partition_pivot` · `./dsa test 03/partition_pivot`
+- [x] `valid_palindrome` · `./dsa test 03/valid_palindrome`
+- [x] `two_sum_ii` · `./dsa test 03/two_sum_ii`
+- [x] `three_sum` · `./dsa test 03/three_sum`
+- [x] `container_most_water` · `./dsa test 03/container_most_water`
+- [x] `trapping_rain_water` · `./dsa test 03/trapping_rain_water`
+
+### Python
+- [ ] `dedup_sorted` · `./dsa test 03/dedup_sorted --py`
+- [ ] `partition_pivot` · `./dsa test 03/partition_pivot --py`
+- [ ] `valid_palindrome` · `./dsa test 03/valid_palindrome --py`
+- [ ] `two_sum_ii` · `./dsa test 03/two_sum_ii --py`
+- [ ] `three_sum` · `./dsa test 03/three_sum --py`
+- [ ] `container_most_water` · `./dsa test 03/container_most_water --py`
+- [ ] `trapping_rain_water` · `./dsa test 03/trapping_rain_water --py`
+
 ## CLRS quick reference
 Not directly covered by CLRS.
 

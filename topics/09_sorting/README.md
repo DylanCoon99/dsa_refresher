@@ -26,6 +26,25 @@ Attempt cold (≤ 40 min each): `sort_colors`, `kth_largest_array`. Both comfort
 - [ ] `largest_number` · Medium · `./dsa test 09/largest_number`
 - [ ] `h_index` · Medium · `./dsa test 09/h_index`
 
+## By language
+The checklists above count a problem as done in either language. These track each language separately.
+
+### C++
+- [ ] `sort_an_array` · `./dsa test 09/sort_an_array`
+- [ ] `quickselect` · `./dsa test 09/quickselect`
+- [ ] `sort_colors` · `./dsa test 09/sort_colors`
+- [ ] `kth_largest_array` · `./dsa test 09/kth_largest_array`
+- [ ] `largest_number` · `./dsa test 09/largest_number`
+- [ ] `h_index` · `./dsa test 09/h_index`
+
+### Python
+- [ ] `sort_an_array` · `./dsa test 09/sort_an_array --py`
+- [ ] `quickselect` · `./dsa test 09/quickselect --py`
+- [ ] `sort_colors` · `./dsa test 09/sort_colors --py`
+- [ ] `kth_largest_array` · `./dsa test 09/kth_largest_array --py`
+- [ ] `largest_number` · `./dsa test 09/largest_number --py`
+- [ ] `h_index` · `./dsa test 09/h_index --py`
+
 ## CLRS quick reference (≈85 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
 |---|---|---|---|
