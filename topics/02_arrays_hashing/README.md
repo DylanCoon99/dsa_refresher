@@ -40,7 +40,7 @@ The checklists above count a problem as done in either language. These track eac
 ### Python
 - [ ] `hash_map` · `./dsa test 02/hash_map --py`
 - [x] `contains_duplicate` · `./dsa test 02/contains_duplicate --py`
-- [ ] `valid_anagram` · `./dsa test 02/valid_anagram --py`
+- [x] `valid_anagram` · `./dsa test 02/valid_anagram --py`
 - [ ] `two_sum` · `./dsa test 02/two_sum --py`
 - [ ] `group_anagrams` · `./dsa test 02/group_anagrams --py`
 - [ ] `top_k_frequent` · `./dsa test 02/top_k_frequent --py`
