@@ -5,3 +5,7 @@ build/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Offline study resources (not committed)
+resources/
+topics/*/*/resources/
