@@ -39,8 +39,8 @@ The checklists above count a problem as done in either language. These track eac
 
 ### Python
 - [ ] `queue_two_stacks` · `./dsa test 06/queue_two_stacks --py`
-- [ ] `min_stack` · `./dsa test 06/min_stack --py`
-- [ ] `valid_parentheses` · `./dsa test 06/valid_parentheses --py`
+- [x] `min_stack` · `./dsa test 06/min_stack --py`
+- [x] `valid_parentheses` · `./dsa test 06/valid_parentheses --py`
 - [ ] `eval_rpn` · `./dsa test 06/eval_rpn --py`
 - [ ] `daily_temperatures` · `./dsa test 06/daily_temperatures --py`
 - [ ] `car_fleet` · `./dsa test 06/car_fleet --py`

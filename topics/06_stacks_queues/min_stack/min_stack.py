@@ -2,21 +2,30 @@
 # pop/top/getMin are never called on an empty stack.
 class MinStack:
     def __init__(self) -> None:
-        # TODO: set up your storage here
-        pass
+        self.stack = []
+        self.min_list = [] # keeps track of the mins; append to it if we have a new minimum, remove from it when that minimum is popped
 
     def push(self, val: int) -> None:
-        # TODO: implement
-        pass
+        
+        if len(self.min_list) == 0:
+            self.min_list.append(val)
+        elif val <= self.min_list[-1]:
+            self.min_list.append(val)
+        
+        self.stack.append(val)
 
     def pop(self) -> None:
-        # TODO: implement
-        pass
+        
+        # remove the top element
+        val = self.stack.pop()
+
+        # update self.min_list
+        if val == self.min_list[-1]:
+            self.min_list.pop()
+        
 
     def top(self) -> int:
-        # TODO: implement
-        return 0
+        return self.stack[-1]
 
     def getMin(self) -> int:
-        # TODO: implement
-        return 0
+        return self.min_list[-1]
