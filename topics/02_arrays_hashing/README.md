@@ -38,7 +38,7 @@ The checklists above count a problem as done in either language. These track eac
 - [x] `longest_consecutive` · `./dsa test 02/longest_consecutive`
 
 ### Python
-- [ ] `hash_map` · `./dsa test 02/hash_map --py`
+- [x] `hash_map` · `./dsa test 02/hash_map --py`
 - [x] `contains_duplicate` · `./dsa test 02/contains_duplicate --py`
 - [x] `valid_anagram` · `./dsa test 02/valid_anagram --py`
 - [ ] `two_sum` · `./dsa test 02/two_sum --py`
