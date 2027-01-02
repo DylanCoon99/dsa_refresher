@@ -45,7 +45,7 @@ The checklists above count a problem as done in either language. These track eac
 - [ ] `group_anagrams` · `./dsa test 02/group_anagrams --py`
 - [ ] `top_k_frequent` · `./dsa test 02/top_k_frequent --py`
 - [x] `product_except_self` · `./dsa test 02/product_except_self --py`
-- [ ] `longest_consecutive` · `./dsa test 02/longest_consecutive --py`
+- [x] `longest_consecutive` · `./dsa test 02/longest_consecutive --py`
 
 ## CLRS quick reference (≈50 min, all optional)
 | When | Read (3e / 4e) | What to read | Skip if |
